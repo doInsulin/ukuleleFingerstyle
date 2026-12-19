@@ -47,7 +47,7 @@
     const normalize=text=>text.normalize('NFKC').toLowerCase().replace(/[\s\p{P}～~→]/gu,'');
     const terms=$('search').value.trim().split(/\s+/).map(normalize);
     const fields=[s.title,s.singer,s.composer,s.opus,foreign[s.id],composers[s.composer],s.version,
-      ...(s.aliases||[]),...(s.dramas||[]),...(s.tags||[]),s.category].filter(Boolean).map(normalize);
+      ...(s.aliases||[]),...(s.dramas||[]),...(s.tags||[]),...(s.categories||[s.category]),s.description].filter(Boolean).map(normalize);
     return terms.every(term=>!term||fields.some(field=>field.includes(term)));
   }
   const levelName=()=>settings.level===0&&current.entryName||Arrangement.levels[settings.level].name;
@@ -57,8 +57,8 @@
     const top=nav.scrollTop;
     const expanded=$('requests')?.open;
     nav.replaceChildren();
-    const tracks=library.filter(s=>searchMatch(s)&&filters.match(s));
-    if(imported&&searchMatch(imported)) tracks.unshift(imported);
+    const tracks=Library.ordered(library).filter(s=>searchMatch(s)&&filters.match(s));
+    if(imported&&!$('folders').value&&searchMatch(imported)) tracks.unshift(imported);
     $('count').textContent=tracks.filter(s=>s.id!=='import').length;
     for (const score of tracks) {
       const b=document.createElement('button');
@@ -138,7 +138,8 @@
     const info=s.catalog;
     $('review').hidden=info?.versions[settings.level].status!=='待审核';
     if(info) {
-      p([info.category,info.period,...info.instruments,...info.skills].join(' · '));
+      if(s.description)p(s.description);
+      p([...(s.categories||[info.category]),info.period,...info.instruments,...info.skills].join(' · '));
       if(SongRequests.files.has(s))p('自有谱 · '+s.file+' · 主旋律 '+(s.melodyTrack+1)+' 轨'+
         (s.instrumentalTrack==null?'':' · 器乐 '+(s.instrumentalTrack+1)+' 轨')+'。未核验曲名和编曲，仅本次打开有效。');
       else p(s.localEdition?'底本调性、15 品 · 自动检查':'原调、15 品设置下的版本检查');
@@ -173,6 +174,9 @@
     sheet.render(structure,result,zoom/100,first,printMode,current.measureNames);
     if(!printMode&&player.position>0) sheet.highlight(structure.clock.tick(player.position),player.playing);
   }
+  function toggleScore(disabled){
+    for(const el of document.querySelectorAll('.levels button,#play,#prev,#next,#seek,#export,#print,#settings,#details,#bigger,#smaller,#zoom'))el.disabled=disabled;
+  }
   function select(score,keep=false) {
     const st=score===current?structure:Structure.extract(score);
     const effective={...settings};
@@ -195,6 +199,7 @@
     automaticShift=(score===current&&automaticShift)||requested!==effective.transpose;
     settings.transpose=effective.transpose;
     if(requested!==effective.transpose)notify('为保持整句音程，全曲移调 '+settings.transpose+' 半音。');
+    if(!current)toggleScore(false);
     current=score;structure=st;result=compiled;
     levels.forEach((e,i)=>e.setAttribute('aria-pressed',String(i===settings.level)));
     renderList();
@@ -243,6 +248,7 @@
     try {
       const score=await ScoreImport.read(file);
       $('search').value='';
+      $('folders').value='';
       imported=score;
       importFile=file;
       select(score);
@@ -352,6 +358,11 @@
     clearTimeout(resizing);
     resizing=setTimeout(()=>{if(!printMode&&current)layout();},140);
   });
-  select(library[0]);
+  if(library.length)select(library.find(s=>s.id===window.ORGANIZATION?.preview)||library[0]);
+  else {
+    renderList();
+    $('title').textContent='暂无展示曲目';
+    toggleScore(true);
+  }
 })();
 
