@@ -62,9 +62,12 @@
       const { seconds } = structure.clock;
       this._duration = seconds(structure.end);
       this._position = 0;
-      this._events = result.notes.map(n => ({
-        start: seconds(n.tick), end: seconds(n.tick + n.duration), note: n
-      })).sort((a, b) => a.start - b.start);
+      let lead;
+      this._events = result.notes.map(n => {
+        const note=n.technique==='S'&&lead?{...n,slideFrom:lead.pitch}:n;
+        if(n.role==='melody') lead=n;
+        return {start:seconds(n.tick),end:seconds(n.tick+n.duration),note};
+      }).sort((a, b) => a.start - b.start);
       this._frame(0, false);
     }
 
@@ -171,6 +174,10 @@
       const source = ctx.createBufferSource();
       source.buffer = sound.buffer;
       source.playbackRate.value = sound.rate;
+      if(note.slideFrom!=null && when-onset<.01){
+        source.playbackRate.setValueAtTime(sound.rate*2**((note.slideFrom-note.pitch)/12),when);
+        source.playbackRate.exponentialRampToValueAtTime(sound.rate,when+Math.min(.075,length*.35));
+      }
       // A quiet final cycle continues until the notated release, even at
       // practice speeds. Resume within the waveform without a fresh attack.
       source.loop = true;
@@ -179,7 +186,7 @@
       let offset = (when - onset) * sound.rate;
       if (offset >= source.loopStart) offset = source.loopStart + ((offset - source.loopStart) % sound.period);
       const envelope = ctx.createGain();
-      const level = .248 * ((note.velocity ?? 90) / 127) ** .78 * (note.role === 'harmony' ? .82 : 1) / sound.peak;
+      const level = .248 * ((note.velocity ?? 90) / 127) ** .78 * (note.technique ? .76 : note.role === 'harmony' ? .82 : 1) / sound.peak;
       envelope.gain.setValueAtTime(0, when);
       envelope.gain.linearRampToValueAtTime(level, when + Math.min(.002, length * .15));
       envelope.gain.setValueAtTime(level, end - Math.min(.023, length * .32));

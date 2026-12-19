@@ -49,6 +49,26 @@
     }
     for(let p=last.sort((a,b)=>a.cost-b.cost)[0];p;p=p.prev) p.n.finger=p.f;
   }
+  // Suggest legato only between adjacent, unbroken melody notes on one string.
+  function ornaments(notes,st) {
+    let prev,last=-Infinity,held=[];
+    for(const n of notes){
+      held=held.filter(p=>p.tick+p.duration>n.tick);
+      if(n.role==='melody'){
+        const d=n.fret-prev?.fret;
+        if(prev && prev.tick+prev.duration===n.tick && n.string===prev.string &&
+          n.tick-last>=st.ppq*2 && Math.abs(d)<=3 && d && prev.duration<=st.ppq &&
+          !held.some(p=>p.fret) && st.notes[n.sourceId].pitch-st.notes[prev.sourceId].pitch===d){
+          if(n.finger===prev.finger && n.fret && prev.fret) n.technique='S';
+          else if(Math.sign(n.finger-prev.finger)===Math.sign(d) && Math.abs(d)<=2)
+            n.technique=d>0?'H':'P';
+          if(n.technique) last=n.tick;
+        }
+        prev=n;
+      }
+      held.push(n);
+    }
+  }
   function optimize(structure,plan) {
     const {level,frames}=plan;
     let states=[{sounding:[],hand:0,cost:0,lead:null,steps:null}];
@@ -75,6 +95,9 @@
           let cost=s.cost+c.cost+level.shift*(Math.max(0,jump-2)*.86+jump*.135)+travel*.22
             +(rapid ? Math.max(0,jump-4)*1.65 : 0)
             +Math.max(0,gap-6)*.46+(reversal?2.25:0);
+          if(structure.ballad?.local&&rapid&&p.fret&&lead.fret&&
+              structure.clock.seconds(tick)-structure.clock.seconds(p.tick)<.12)
+            cost+=Math.max(0,Math.abs(p.fret-lead.fret)-4)*8;
           if(p && p.original===frame.leadPitch && (p.string!==lead.string||p.pitch!==lead.pitch)) cost+=1.4;
           let notes;
           if(!held.length) notes=(c.fingered??=fingers([],c.notes,level.span));
@@ -82,20 +105,33 @@
           if(notes) put(s,notes,held,cost,hand,{...lead,original:frame.leadPitch});
         }
         // 不截断尚在发声的音。无法加音时保留当前按法，代价引导回溯改选前一和弦。
-        if(held.length) put(s,[],held,s.cost+(frame.under?14:48),s.hand,p);
+        if(!frame.required&&(held.length||structure.ballad))put(s,[],held,s.cost+(frame.under?14:48),s.hand,p);
       }
-      states=[...next.values()].sort((a,b)=>a.cost-b.cost).slice(0,18);
+      const sorted=[...next.values()].sort((a,b)=>a.cost-b.cost);
+      states=sorted.slice(0,18);
+      // Keep a fallback without held accompaniment, so a later vocal attack
+      // cannot be crowded out of the beam by cheaper chord combinations.
+      if(structure.ballad&&states.length===18){
+        const safe=sorted.find(s=>s.sounding.every(n=>n.role==='melody'));
+        if(safe&&!states.includes(safe))states[17]=safe;
+      }
       if(!states.length) throw Error('无法在当前位置生成有效指法');
     }
     const path=[];
     for(let step=states[0].steps;step;step=step.prev) path.push(step.notes);
     const notes=path.reverse().flat().map((n,id)=>({...n,id}));
     refineRuns(notes);
+    if(structure.ornaments&&level.capacity>=3) ornaments(notes,structure);
     const mapping=structure.notes.map(n=>({sourceId:n.id,targetId:null,
       reason:plan.dropped.get(n.id)||'和声简化或持续音占用'}));
     for(const n of notes) mapping[n.sourceId]={sourceId:n.sourceId,targetId:n.id,
       semitones:n.pitch-structure.notes[n.sourceId].pitch};
-    return {notes,mapping,register:plan.register};
+    const result={notes,mapping,register:plan.register};
+    if(structure.ballad){
+      result.audit=Ballad.audit(structure,result,plan.settings);
+      result.register=result.audit.octaveChanges?null:result.audit.phrases[0].offset;
+    }
+    return result;
   }
   window.Fingering={optimize};
 })();

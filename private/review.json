@@ -1,0 +1,1116 @@
+[
+  {
+    "id": "jp-first-love",
+    "category": "日语流行",
+    "period": "现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "completeness": "全曲",
+    "versions": [
+      {
+        "level": 0,
+        "name": "入门",
+        "noteCount": 521,
+        "maxFret": 15,
+        "span": 0,
+        "onsets": 521,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 2,
+        "maxCells": 12,
+        "errors": [],
+        "reasons": [
+          "实际使用反馈有问题，待定位并复核原版"
+        ],
+        "transpose": 0,
+        "status": "待审核"
+      },
+      {
+        "level": 1,
+        "name": "简易",
+        "noteCount": 587,
+        "maxFret": 15,
+        "span": 2,
+        "onsets": 521,
+        "overlaps": 6,
+        "fastShifts": 0,
+        "short": 2,
+        "maxCells": 12,
+        "errors": [],
+        "reasons": [
+          "实际使用反馈有问题，待定位并复核原版"
+        ],
+        "transpose": 0,
+        "status": "待审核"
+      },
+      {
+        "level": 2,
+        "name": "标准",
+        "noteCount": 1050,
+        "maxFret": 15,
+        "span": 3,
+        "onsets": 606,
+        "overlaps": 128,
+        "fastShifts": 0,
+        "short": 2,
+        "maxCells": 12,
+        "errors": [],
+        "reasons": [
+          "实际使用反馈有问题，待定位并复核原版"
+        ],
+        "transpose": 0,
+        "status": "待审核"
+      },
+      {
+        "level": 3,
+        "name": "进阶",
+        "noteCount": 1033,
+        "maxFret": 15,
+        "span": 4,
+        "onsets": 573,
+        "overlaps": 102,
+        "fastShifts": 0,
+        "short": 2,
+        "maxCells": 12,
+        "errors": [],
+        "reasons": [
+          "实际使用反馈有问题，待定位并复核原版"
+        ],
+        "transpose": 0,
+        "status": "待审核"
+      }
+    ]
+  },
+  {
+    "id": "jp-ram-wire",
+    "category": "日语流行",
+    "period": "现代",
+    "instruments": [
+      "风物之诗琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "completeness": "全曲",
+    "versions": [
+      {
+        "level": 0,
+        "name": "入门",
+        "noteCount": 533,
+        "maxFret": 14,
+        "span": 0,
+        "onsets": 533,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 12,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 1,
+        "name": "简易",
+        "noteCount": 590,
+        "maxFret": 14,
+        "span": 1,
+        "onsets": 533,
+        "overlaps": 37,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 12,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 2,
+        "name": "标准",
+        "noteCount": 1281,
+        "maxFret": 14,
+        "span": 3,
+        "onsets": 736,
+        "overlaps": 279,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 14,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 3,
+        "name": "进阶",
+        "noteCount": 1403,
+        "maxFret": 14,
+        "span": 4,
+        "onsets": 805,
+        "overlaps": 368,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 14,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      }
+    ]
+  },
+  {
+    "id": "jp-hitomi",
+    "category": "日语流行",
+    "period": "现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "completeness": "全曲",
+    "versions": [
+      {
+        "level": 0,
+        "name": "入门",
+        "noteCount": 626,
+        "maxFret": 13,
+        "span": 0,
+        "onsets": 626,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 11,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 1,
+        "name": "简易",
+        "noteCount": 697,
+        "maxFret": 13,
+        "span": 2,
+        "onsets": 626,
+        "overlaps": 54,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 11,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 2,
+        "name": "标准",
+        "noteCount": 1162,
+        "maxFret": 13,
+        "span": 3,
+        "onsets": 759,
+        "overlaps": 324,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 14,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 3,
+        "name": "进阶",
+        "noteCount": 1216,
+        "maxFret": 15,
+        "span": 4,
+        "onsets": 753,
+        "overlaps": 309,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 14,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      }
+    ]
+  },
+  {
+    "id": "jp-itoshiki",
+    "category": "日剧主题曲",
+    "period": "现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "completeness": "全曲",
+    "versions": [
+      {
+        "level": 0,
+        "name": "入门",
+        "noteCount": 319,
+        "maxFret": 12,
+        "span": 0,
+        "onsets": 319,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 12,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 1,
+        "name": "简易",
+        "noteCount": 350,
+        "maxFret": 12,
+        "span": 1,
+        "onsets": 319,
+        "overlaps": 17,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 12,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 2,
+        "name": "标准",
+        "noteCount": 541,
+        "maxFret": 14,
+        "span": 3,
+        "onsets": 385,
+        "overlaps": 140,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 12,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 3,
+        "name": "进阶",
+        "noteCount": 540,
+        "maxFret": 14,
+        "span": 4,
+        "onsets": 375,
+        "overlaps": 140,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 12,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      }
+    ]
+  },
+  {
+    "id": "jp-planetarium",
+    "category": "日语流行",
+    "period": "现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "completeness": "全曲",
+    "versions": [
+      {
+        "level": 0,
+        "name": "入门",
+        "noteCount": 383,
+        "maxFret": 15,
+        "span": 0,
+        "onsets": 383,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 10,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 1,
+        "name": "简易",
+        "noteCount": 431,
+        "maxFret": 15,
+        "span": 2,
+        "onsets": 383,
+        "overlaps": 2,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 10,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 2,
+        "name": "标准",
+        "noteCount": 806,
+        "maxFret": 15,
+        "span": 3,
+        "onsets": 512,
+        "overlaps": 182,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 11,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 3,
+        "name": "进阶",
+        "noteCount": 786,
+        "maxFret": 15,
+        "span": 4,
+        "onsets": 487,
+        "overlaps": 156,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 11,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      }
+    ]
+  },
+  {
+    "id": "jp-yuki",
+    "category": "日语流行",
+    "period": "现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "completeness": "全曲",
+    "versions": [
+      {
+        "level": 0,
+        "name": "入门",
+        "noteCount": 631,
+        "maxFret": 14,
+        "span": 0,
+        "onsets": 631,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 11,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 1,
+        "name": "简易",
+        "noteCount": 696,
+        "maxFret": 14,
+        "span": 2,
+        "onsets": 631,
+        "overlaps": 29,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 11,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 2,
+        "name": "标准",
+        "noteCount": 1042,
+        "maxFret": 15,
+        "span": 3,
+        "onsets": 749,
+        "overlaps": 226,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 14,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 3,
+        "name": "进阶",
+        "noteCount": 1057,
+        "maxFret": 14,
+        "span": 4,
+        "onsets": 749,
+        "overlaps": 247,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 13,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      }
+    ]
+  },
+  {
+    "id": "jp-sakura",
+    "category": "日语流行",
+    "period": "现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "completeness": "全曲",
+    "versions": [
+      {
+        "level": 0,
+        "name": "入门",
+        "noteCount": 604,
+        "maxFret": 15,
+        "span": 0,
+        "onsets": 604,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 24,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 1,
+        "name": "简易",
+        "noteCount": 664,
+        "maxFret": 15,
+        "span": 2,
+        "onsets": 604,
+        "overlaps": 47,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 24,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 2,
+        "name": "标准",
+        "noteCount": 1112,
+        "maxFret": 15,
+        "span": 3,
+        "onsets": 673,
+        "overlaps": 212,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 24,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 3,
+        "name": "进阶",
+        "noteCount": 1156,
+        "maxFret": 15,
+        "span": 4,
+        "onsets": 680,
+        "overlaps": 222,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 24,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      }
+    ]
+  },
+  {
+    "id": "jp-nada",
+    "category": "日语流行",
+    "period": "现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "completeness": "全曲",
+    "versions": [
+      {
+        "level": 0,
+        "name": "入门",
+        "noteCount": 366,
+        "maxFret": 15,
+        "span": 0,
+        "onsets": 366,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 10,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 1,
+        "name": "简易",
+        "noteCount": 433,
+        "maxFret": 15,
+        "span": 2,
+        "onsets": 366,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 11,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 2,
+        "name": "标准",
+        "noteCount": 871,
+        "maxFret": 15,
+        "span": 3,
+        "onsets": 515,
+        "overlaps": 161,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 12,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 3,
+        "name": "进阶",
+        "noteCount": 892,
+        "maxFret": 15,
+        "span": 4,
+        "onsets": 496,
+        "overlaps": 138,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 12,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      }
+    ]
+  },
+  {
+    "id": "jp-konayuki",
+    "category": "日剧主题曲",
+    "period": "现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "completeness": "全曲",
+    "versions": [
+      {
+        "level": 0,
+        "name": "入门",
+        "noteCount": 493,
+        "maxFret": 15,
+        "span": 0,
+        "onsets": 493,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 13,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 1,
+        "name": "简易",
+        "noteCount": 553,
+        "maxFret": 15,
+        "span": 2,
+        "onsets": 493,
+        "overlaps": 20,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 13,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 2,
+        "name": "标准",
+        "noteCount": 925,
+        "maxFret": 15,
+        "span": 3,
+        "onsets": 609,
+        "overlaps": 198,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 14,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 3,
+        "name": "进阶",
+        "noteCount": 935,
+        "maxFret": 15,
+        "span": 4,
+        "onsets": 605,
+        "overlaps": 196,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 14,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      }
+    ]
+  },
+  {
+    "id": "jp-flavor",
+    "category": "日语流行",
+    "period": "现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "completeness": "全曲",
+    "versions": [
+      {
+        "level": 0,
+        "name": "入门",
+        "noteCount": 500,
+        "maxFret": 14,
+        "span": 0,
+        "onsets": 500,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 10,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 1,
+        "name": "简易",
+        "noteCount": 518,
+        "maxFret": 14,
+        "span": 2,
+        "onsets": 500,
+        "overlaps": 6,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 10,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 2,
+        "name": "标准",
+        "noteCount": 802,
+        "maxFret": 14,
+        "span": 3,
+        "onsets": 565,
+        "overlaps": 133,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 11,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 3,
+        "name": "进阶",
+        "noteCount": 800,
+        "maxFret": 14,
+        "span": 4,
+        "onsets": 565,
+        "overlaps": 144,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 11,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      }
+    ]
+  },
+  {
+    "id": "jp-only-human",
+    "category": "日剧主题曲",
+    "period": "现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "completeness": "全曲",
+    "versions": [
+      {
+        "level": 0,
+        "name": "入门",
+        "noteCount": 390,
+        "maxFret": 14,
+        "span": 0,
+        "onsets": 390,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 10,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 1,
+        "name": "简易",
+        "noteCount": 427,
+        "maxFret": 14,
+        "span": 2,
+        "onsets": 390,
+        "overlaps": 22,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 10,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 2,
+        "name": "标准",
+        "noteCount": 763,
+        "maxFret": 14,
+        "span": 3,
+        "onsets": 569,
+        "overlaps": 251,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 12,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 3,
+        "name": "进阶",
+        "noteCount": 763,
+        "maxFret": 15,
+        "span": 4,
+        "onsets": 559,
+        "overlaps": 246,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 12,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      }
+    ]
+  },
+  {
+    "id": "jp-sena",
+    "category": "日剧OST",
+    "period": "现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "completeness": "全曲",
+    "versions": [
+      {
+        "level": 0,
+        "name": "入门",
+        "noteCount": 380,
+        "maxFret": 15,
+        "span": 0,
+        "onsets": 380,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 30,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 1,
+        "name": "简易",
+        "noteCount": 404,
+        "maxFret": 15,
+        "span": 2,
+        "onsets": 380,
+        "overlaps": 6,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 30,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 2,
+        "name": "标准",
+        "noteCount": 546,
+        "maxFret": 15,
+        "span": 3,
+        "onsets": 381,
+        "overlaps": 65,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 30,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 3,
+        "name": "进阶",
+        "noteCount": 574,
+        "maxFret": 15,
+        "span": 4,
+        "onsets": 407,
+        "overlaps": 76,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 30,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      }
+    ]
+  },
+  {
+    "id": "jp-march9",
+    "category": "日剧主题曲",
+    "period": "现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "completeness": "全曲",
+    "versions": [
+      {
+        "level": 0,
+        "name": "入门",
+        "noteCount": 421,
+        "maxFret": 15,
+        "span": 0,
+        "onsets": 421,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 16,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 1,
+        "name": "简易",
+        "noteCount": 458,
+        "maxFret": 15,
+        "span": 2,
+        "onsets": 421,
+        "overlaps": 13,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 16,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 2,
+        "name": "标准",
+        "noteCount": 952,
+        "maxFret": 15,
+        "span": 3,
+        "onsets": 523,
+        "overlaps": 157,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 16,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 3,
+        "name": "进阶",
+        "noteCount": 950,
+        "maxFret": 15,
+        "span": 4,
+        "onsets": 510,
+        "overlaps": 145,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 16,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      }
+    ]
+  },
+  {
+    "id": "jp-hanamizuki",
+    "category": "日语流行",
+    "period": "现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "completeness": "全曲",
+    "versions": [
+      {
+        "level": 0,
+        "name": "入门",
+        "noteCount": 861,
+        "maxFret": 14,
+        "span": 0,
+        "onsets": 861,
+        "overlaps": 0,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 32,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 1,
+        "name": "简易",
+        "noteCount": 904,
+        "maxFret": 14,
+        "span": 2,
+        "onsets": 861,
+        "overlaps": 6,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 32,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 2,
+        "name": "标准",
+        "noteCount": 1383,
+        "maxFret": 14,
+        "span": 3,
+        "onsets": 970,
+        "overlaps": 204,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 32,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      },
+      {
+        "level": 3,
+        "name": "进阶",
+        "noteCount": 1490,
+        "maxFret": 14,
+        "span": 4,
+        "onsets": 1080,
+        "overlaps": 313,
+        "fastShifts": 0,
+        "short": 0,
+        "maxCells": 32,
+        "errors": [],
+        "reasons": [],
+        "transpose": 0,
+        "status": "自动通过"
+      }
+    ]
+  }
+]

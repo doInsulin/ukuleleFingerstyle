@@ -1,0 +1,1471 @@
+[
+  {
+    "id": "chaconne",
+    "category": "首批曲目",
+    "period": "巴洛克时期",
+    "instruments": [
+      "小提琴"
+    ],
+    "skills": [
+      "多声部",
+      "和弦",
+      "换把"
+    ],
+    "legacy": true
+  },
+  {
+    "id": "cello",
+    "category": "首批曲目",
+    "period": "巴洛克时期",
+    "instruments": [
+      "大提琴"
+    ],
+    "skills": [
+      "分解和弦",
+      "换弦"
+    ],
+    "legacy": true
+  },
+  {
+    "id": "wtc",
+    "category": "首批曲目",
+    "period": "巴洛克时期",
+    "instruments": [
+      "键盘乐器"
+    ],
+    "skills": [
+      "分解和弦",
+      "持续音"
+    ],
+    "legacy": true
+  },
+  {
+    "id": "czardas",
+    "category": "首批曲目",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "小提琴",
+      "钢琴"
+    ],
+    "skills": [
+      "变速",
+      "换把"
+    ],
+    "legacy": true
+  },
+  {
+    "id": "spring",
+    "category": "首批曲目",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "旋律伴奏",
+      "换弦"
+    ],
+    "legacy": true
+  },
+  {
+    "id": "elise",
+    "category": "首批曲目",
+    "period": "古典主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "半音",
+      "旋律伴奏"
+    ],
+    "legacy": true
+  },
+  {
+    "id": "moonlight",
+    "category": "首批曲目",
+    "period": "古典主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "三连音",
+      "持续音"
+    ],
+    "legacy": true
+  },
+  {
+    "id": "caprice",
+    "category": "首批曲目",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "小提琴"
+    ],
+    "skills": [
+      "跳进",
+      "快速音群"
+    ],
+    "legacy": true
+  },
+  {
+    "id": "scale",
+    "category": "首批曲目",
+    "period": "基础训练",
+    "instruments": [
+      "尤克里里"
+    ],
+    "skills": [
+      "音阶",
+      "双音"
+    ],
+    "legacy": true
+  },
+  {
+    "id": "cross",
+    "category": "首批曲目",
+    "period": "基础训练",
+    "instruments": [
+      "尤克里里"
+    ],
+    "skills": [
+      "分解和弦",
+      "换弦"
+    ],
+    "legacy": true
+  },
+  {
+    "id": "mu40",
+    "category": "巴赫",
+    "period": "巴洛克时期",
+    "instruments": [
+      "键盘乐器"
+    ],
+    "skills": [
+      "多声部",
+      "快速音群"
+    ],
+    "title": "C大调二部创意曲·第1首",
+    "composer": "巴赫",
+    "opus": "BWV 772",
+    "scope": "全曲",
+    "file": "sources/collection/mu40.mid",
+    "sha256": "9b9a6213941932d5171d9102d85912c3c1c61f8176ce02005cd2198881823c2d",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=40",
+    "download": "https://www.mutopiaproject.org/ftp/BachJS/BWV772/bach-invention-01/bach-invention-01.mid",
+    "originalName": "bach-invention-01.mid",
+    "source": "Mutopia-2008/06/15-40 · Invention 1 · 制谱 jeff covey",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。改编谱沿用 CC BY-SA 3.0。"
+  },
+  {
+    "id": "mu67",
+    "category": "巴赫",
+    "period": "巴洛克时期",
+    "instruments": [
+      "键盘乐器"
+    ],
+    "skills": [
+      "多声部",
+      "快速音群"
+    ],
+    "title": "D小调二部创意曲·第4首",
+    "composer": "巴赫",
+    "opus": "BWV 775",
+    "scope": "全曲",
+    "file": "sources/collection/mu67.mid",
+    "sha256": "5ecc06eb04d56ea40bd4db64bfd49ac9bff523e46d134912fa5bd07aea1db1c7",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=67",
+    "download": "https://www.mutopiaproject.org/ftp/BachJS/BWV775/bach-invention-04/bach-invention-04.mid",
+    "originalName": "bach-invention-04.mid",
+    "source": "Mutopia-2008/06/15-67 · Invention 4 · 制谱 Allen Garvin",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。"
+  },
+  {
+    "id": "mu61",
+    "category": "巴赫",
+    "period": "巴洛克时期",
+    "instruments": [
+      "键盘乐器"
+    ],
+    "skills": [
+      "多声部",
+      "快速音群"
+    ],
+    "title": "F大调二部创意曲·第8首",
+    "composer": "巴赫",
+    "opus": "BWV 779",
+    "scope": "全曲",
+    "file": "sources/collection/mu61.mid",
+    "sha256": "07238719180171f76283756405ee43a0319226e869283bf29affb9e4c360e6f8",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=61",
+    "download": "https://www.mutopiaproject.org/ftp/BachJS/BWV779/bach-invention-08/bach-invention-08.mid",
+    "originalName": "bach-invention-08.mid",
+    "source": "Mutopia-2008/06/15-61 · Invention 8 · 制谱 Allen Garvin",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。",
+    "padEnd": true
+  },
+  {
+    "id": "mu59",
+    "category": "巴赫",
+    "period": "巴洛克时期",
+    "instruments": [
+      "键盘乐器"
+    ],
+    "skills": [
+      "多声部",
+      "快速音群"
+    ],
+    "title": "A小调二部创意曲·第13首",
+    "composer": "巴赫",
+    "opus": "BWV 784",
+    "scope": "全曲",
+    "file": "sources/collection/mu59.mid",
+    "sha256": "e5b4dd4790ee2f2fdadca75630790a373363e1f6cb4558838e34bbad907364f1",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=59",
+    "download": "https://www.mutopiaproject.org/ftp/BachJS/BWV784/bach-invention-13/bach-invention-13.mid",
+    "originalName": "bach-invention-13.mid",
+    "source": "Mutopia-2008/06/15-59 · Invention 13 · 制谱 Allen Garvin",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。"
+  },
+  {
+    "id": "mu550",
+    "category": "巴赫",
+    "period": "巴洛克时期",
+    "instruments": [
+      "键盘乐器"
+    ],
+    "skills": [
+      "分解和弦",
+      "变速"
+    ],
+    "title": "C小调前奏曲",
+    "composer": "巴赫",
+    "opus": "BWV 847",
+    "scope": "全曲",
+    "file": "sources/collection/mu550.mid",
+    "sha256": "9e29d5b640d875bcfa93824cc963a4d9419ce2139cfd4e786148d45127e602d8",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=550",
+    "download": "https://www.mutopiaproject.org/ftp/BachJS/BWV847/bwv847a/bwv847a.mid",
+    "originalName": "bwv847a.mid",
+    "source": "Mutopia-2006/07/02-550 · Das Wohltemperierte Clavier I, Praeludium II · 制谱 Davide Castellone",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。"
+  },
+  {
+    "id": "mu538",
+    "category": "巴赫",
+    "period": "巴洛克时期",
+    "instruments": [
+      "键盘乐器"
+    ],
+    "skills": [
+      "分解和弦",
+      "三连音"
+    ],
+    "title": "D小调前奏曲",
+    "composer": "巴赫",
+    "opus": "BWV 851",
+    "scope": "全曲",
+    "file": "sources/collection/mu538.mid",
+    "sha256": "4e1e1a9784b256e8fe7a41a47363fa4f061e331e9c2069ab2432893d05476022",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=538",
+    "download": "https://www.mutopiaproject.org/ftp/BachJS/BWV851/bwv851a/bwv851a.mid",
+    "originalName": "bwv851a.mid",
+    "source": "Mutopia-2006/07/02-538 · Das Wohltemperierte Clavier I, Praeludium VI · 制谱 Davide Castellone",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。"
+  },
+  {
+    "id": "mu60",
+    "category": "巴赫",
+    "period": "巴洛克时期",
+    "instruments": [
+      "鲁特琴"
+    ],
+    "skills": [
+      "分解和弦",
+      "换弦"
+    ],
+    "title": "鲁特琴前奏曲",
+    "composer": "巴赫",
+    "opus": "BWV 999",
+    "scope": "全曲",
+    "file": "sources/collection/mu60.mid",
+    "sha256": "a246bc598d6e9f94a5a42d2f39849883171cec1b4507f59b44d2a156eddba81c",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=60",
+    "download": "https://www.mutopiaproject.org/ftp/BachJS/BWV999/Bach_Prelude_BWV999/Bach_Prelude_BWV999.mid",
+    "originalName": "Bach_Prelude_BWV999.mid",
+    "source": "Mutopia-2013/01/22-60 · Prelude in D Minor · 制谱 Jakob Bagterp",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。采用移调至 D 小调的版本。",
+    "padEnd": true
+  },
+  {
+    "id": "mu1469",
+    "category": "巴赫",
+    "period": "巴洛克时期",
+    "instruments": [
+      "小提琴"
+    ],
+    "skills": [
+      "快速音群",
+      "换弦"
+    ],
+    "title": "第三小提琴组曲·前奏曲",
+    "composer": "巴赫",
+    "opus": "BWV 1006",
+    "scope": "全乐章",
+    "file": "sources/collection/mu1469.mid",
+    "sha256": "34350b988862b6115b49cb76a36cfd719073adc7bbc490d72f5fefb62e13757f",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1469",
+    "download": "https://www.mutopiaproject.org/ftp/BachJS/BWV1006/bwv-1006_1/bwv-1006_1.mid",
+    "originalName": "bwv-1006_1.mid",
+    "source": "Mutopia-2008/07/13-1469 · BWV 1006 - Preludio · 制谱 Hajo Dezelski",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。改编谱沿用 CC BY-SA 3.0。",
+    "padEnd": true
+  },
+  {
+    "id": "mu301",
+    "category": "小提琴经典作品",
+    "period": "巴洛克时期",
+    "instruments": [
+      "小提琴",
+      "弦乐合奏"
+    ],
+    "skills": [
+      "快速音群",
+      "旋律伴奏"
+    ],
+    "title": "四季·春·第一乐章",
+    "composer": "维瓦尔第",
+    "opus": "RV 269",
+    "scope": "全乐章",
+    "file": "sources/collection/mu301.mid",
+    "sha256": "9f9eaaaac0f1a6b0e1a9af86ff2ff65a0ff786dd4fa8d8b8eda19f8d564e35e0",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=301",
+    "download": "https://www.mutopiaproject.org/ftp/VivaldiA/O8/spring/spring-mids.zip",
+    "originalName": "spring-score.mid",
+    "source": "Mutopia-2010/02/08-301 · La Primavera / Spring · 制谱 Anonymous",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。改编谱沿用 CC BY-SA 3.0。",
+    "pickup": 192,
+    "melodyTrack": 1
+  },
+  {
+    "id": "mu351",
+    "category": "小提琴经典作品",
+    "period": "巴洛克时期",
+    "instruments": [
+      "小提琴",
+      "弦乐合奏"
+    ],
+    "skills": [
+      "旋律伴奏",
+      "持续音"
+    ],
+    "title": "四季·冬·第二乐章",
+    "composer": "维瓦尔第",
+    "opus": "RV 297",
+    "scope": "全乐章",
+    "file": "sources/collection/mu351.mid",
+    "sha256": "4c708c073785ed2ca4f72aa69b244e91f4cf0ea6af64896d9feb3c7ec198f7fa",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=351",
+    "download": "https://www.mutopiaproject.org/ftp/VivaldiA/O8/winter/winter-mids.zip",
+    "originalName": "winter-score-1.mid",
+    "source": "Mutopia-2010/02/08-351 · L'Inverno / Winter · 制谱 Anonymous",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。改编谱沿用 CC BY-SA 3.0。",
+    "melodyTrack": 1
+  },
+  {
+    "id": "mu652",
+    "category": "小提琴经典作品",
+    "period": "巴洛克时期",
+    "instruments": [
+      "小提琴",
+      "通奏低音"
+    ],
+    "skills": [
+      "附点节奏",
+      "旋律伴奏"
+    ],
+    "title": "A大调小提琴奏鸣曲·第一乐章",
+    "composer": "亨德尔",
+    "opus": "HWV 361",
+    "scope": "全乐章",
+    "file": "sources/collection/mu652.mid",
+    "sha256": "e9b5d4c1005a6df904fcf1900caedb1a473c4e9f72d63872ab1b6d6b448e5684",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=652",
+    "download": "https://www.mutopiaproject.org/ftp/HandelGF/HWV361/hwv361/hwv361-mids.zip",
+    "originalName": "HWV361-score.mid",
+    "source": "Mutopia-2006/01/20-652 · Sonata for Violin and Piano HWV 361 · 制谱 Felix Hammer",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。使用小提琴与钢琴版。改编谱沿用 CC BY-SA 2.5。",
+    "melodyTrack": 1
+  },
+  {
+    "id": "mu540",
+    "category": "小提琴经典作品",
+    "period": "巴洛克时期",
+    "instruments": [
+      "小提琴",
+      "通奏低音"
+    ],
+    "skills": [
+      "附点节奏",
+      "换把"
+    ],
+    "title": "G小调奏鸣曲·第一乐章",
+    "composer": "埃克尔斯",
+    "opus": "Grave",
+    "scope": "全乐章",
+    "file": "sources/collection/mu540.mid",
+    "sha256": "9587d76880848a5e67e96418b50e4080afab44352b9b7d87e4e8897aaffbbcee",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=540",
+    "download": "https://www.mutopiaproject.org/ftp/EcclesH/sonata/sonata-mids.zip",
+    "originalName": "sonata.mid",
+    "source": "Mutopia-2015/09/01-540 · Sonata in G minor · 制谱 Benjamin Crowell",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。据 Salmon / Crowell 版小提琴分谱，第 1–5 小节反复并依次进入两个结尾。",
+    "pickup": 192,
+    "segments": [
+      [
+        0,
+        9408
+      ],
+      [
+        192,
+        7872
+      ],
+      [
+        9408,
+        23232
+      ]
+    ]
+  },
+  {
+    "id": "mu1700",
+    "category": "小提琴经典作品",
+    "period": "巴洛克时期",
+    "instruments": [
+      "小提琴",
+      "通奏低音"
+    ],
+    "skills": [
+      "音阶",
+      "换把"
+    ],
+    "title": "D大调卡农·小提琴版",
+    "composer": "帕赫贝尔",
+    "opus": "Canon in D",
+    "scope": "全曲",
+    "file": "sources/collection/mu1700.mid",
+    "sha256": "1358ba0799aeb727be0ef155fc9090ea55762a3b41f85d3dbb02918f4ac66515",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1700",
+    "download": "https://www.mutopiaproject.org/ftp/PachelbelJ/CanonInD/CanonInD.mid",
+    "originalName": "CanonInD.mid",
+    "source": "Mutopia-2009/09/07-1700 · Canon in D · 制谱 Anonymous · 据 Jim Paterson 的版本",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。收录该数字版的单小提琴旋律。"
+  },
+  {
+    "id": "mu1730",
+    "category": "小提琴经典作品",
+    "period": "巴洛克时期",
+    "instruments": [
+      "小提琴"
+    ],
+    "skills": [
+      "变奏",
+      "换弦"
+    ],
+    "title": "绿袖子主题变奏",
+    "composer": "佚名",
+    "opus": "The Division Violin No.27",
+    "scope": "全曲",
+    "file": "sources/collection/mu1730.mid",
+    "sha256": "000a8e3b934c5df618c2da830340e93889704326c3cb3b1f5b2f91b13f7526c4",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1730",
+    "download": "https://www.mutopiaproject.org/ftp/Anonymous/division-violin-two-27/division-violin-two-27.mid",
+    "originalName": "division-violin-two-27.mid",
+    "source": "Mutopia-2009/12/15-1730 · 27. Greensleeves to a Ground with Division (Anonymous) · 制谱 Allen Garvin",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。"
+  },
+  {
+    "id": "mu995",
+    "category": "小提琴经典作品",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "小提琴"
+    ],
+    "skills": [
+      "快速音群",
+      "跳进"
+    ],
+    "title": "第1首随想曲",
+    "composer": "帕格尼尼",
+    "opus": "Op.1 No.1",
+    "scope": "全曲",
+    "file": "sources/collection/mu995.mid",
+    "sha256": "d61c91b96de9f95d48b1f9a848484e9d8c0f45a0e1cb72a4db42d776c51a863c",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=995",
+    "download": "https://www.mutopiaproject.org/ftp/PaganiniN/O1/Caprice_1/Caprice_1.mid",
+    "originalName": "Caprice_1.mid",
+    "source": "Mutopia-2015/05/03-995 · 24 Caprices for Solo Violin: 01 · 制谱 Andrew Buck",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。改编谱沿用 CC BY-SA 3.0。",
+    "pickup": 384
+  },
+  {
+    "id": "mu2167",
+    "category": "小提琴经典作品",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "小提琴",
+      "钢琴"
+    ],
+    "skills": [
+      "分解和弦",
+      "旋律伴奏"
+    ],
+    "title": "圣母颂·小提琴版",
+    "composer": "古诺",
+    "opus": "Ave Maria",
+    "scope": "全曲",
+    "file": "sources/collection/mu2167.mid",
+    "sha256": "374fa21eccbaad7b994da5b8db779c65cc527a382bf819b82126dfcd678a4297",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2167",
+    "download": "https://www.mutopiaproject.org/ftp/GounodC/AveMaria-PianoViolin/AveMaria-PianoViolin.mid",
+    "originalName": "AveMaria-PianoViolin.mid",
+    "source": "Mutopia-2017/01/25-2167 · Ave Maria: Meditation on the First Prelude in C by J. S. Bach · 制谱 Yann Leprince",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。采用小提琴与钢琴版，含古诺创作的独立旋律。",
+    "melodyTrack": 1,
+    "padEnd": true
+  },
+  {
+    "id": "sitt1",
+    "category": "小提琴练习曲",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "小提琴"
+    ],
+    "skills": [
+      "音阶",
+      "换弦"
+    ],
+    "title": "C大调小提琴练习曲·第1首",
+    "composer": "西特",
+    "opus": "Op.32 No.1",
+    "scope": "全曲",
+    "file": "sources/collection/sitt1.mid",
+    "sha256": "1139823f3bb87ac6810d940a5b549ac40b306f83291a5e6c6ed057b6140800a8",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=929",
+    "download": "https://www.mutopiaproject.org/ftp/SittH/O32/Hans_Sitt-100_Etudes_Op32-Book1/Hans_Sitt-100_Etudes_Op32-Book1-mids.zip",
+    "originalName": "Hans_Sitt-100_Etudes_Op32-Book1.mid",
+    "source": "Mutopia-2018/12/05-929 · 100 Etudes · 制谱 Erasmo Fernandes",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。改编谱沿用 CC BY-SA 2.5。"
+  },
+  {
+    "id": "sitt2",
+    "category": "小提琴练习曲",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "小提琴"
+    ],
+    "skills": [
+      "跳进",
+      "换弦"
+    ],
+    "title": "G大调小提琴练习曲·第2首",
+    "composer": "西特",
+    "opus": "Op.32 No.2",
+    "scope": "全曲",
+    "file": "sources/collection/sitt2.mid",
+    "sha256": "f2a8b2c9669c95c618c41949073a18e1f68eb3b6ee060ae70931b4c88f8603c9",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=929",
+    "download": "https://www.mutopiaproject.org/ftp/SittH/O32/Hans_Sitt-100_Etudes_Op32-Book1/Hans_Sitt-100_Etudes_Op32-Book1-mids.zip",
+    "originalName": "Hans_Sitt-100_Etudes_Op32-Book1-1.mid",
+    "source": "Mutopia-2018/12/05-929 · 100 Etudes · 制谱 Erasmo Fernandes",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。改编谱沿用 CC BY-SA 2.5。"
+  },
+  {
+    "id": "sitt3",
+    "category": "小提琴练习曲",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "小提琴"
+    ],
+    "skills": [
+      "音阶",
+      "附点节奏"
+    ],
+    "title": "D大调小提琴练习曲·第3首",
+    "composer": "西特",
+    "opus": "Op.32 No.3",
+    "scope": "全曲",
+    "file": "sources/collection/sitt3.mid",
+    "sha256": "08ce55913d597e3e307b731cd478dd7ec86a9416b8c15350c825eaa16ff718be",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=929",
+    "download": "https://www.mutopiaproject.org/ftp/SittH/O32/Hans_Sitt-100_Etudes_Op32-Book1/Hans_Sitt-100_Etudes_Op32-Book1-mids.zip",
+    "originalName": "Hans_Sitt-100_Etudes_Op32-Book1-2.mid",
+    "source": "Mutopia-2018/12/05-929 · 100 Etudes · 制谱 Erasmo Fernandes",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。改编谱沿用 CC BY-SA 2.5。"
+  },
+  {
+    "id": "sitt7",
+    "category": "小提琴练习曲",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "小提琴"
+    ],
+    "skills": [
+      "三连音",
+      "换弦"
+    ],
+    "title": "C大调小提琴练习曲·第7首",
+    "composer": "西特",
+    "opus": "Op.32 No.7",
+    "scope": "全曲",
+    "file": "sources/collection/sitt7.mid",
+    "sha256": "fe60f9182bf2a1ae6c376ab9d6baba84b614c678325a7571e67cfea0b47b47d9",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=929",
+    "download": "https://www.mutopiaproject.org/ftp/SittH/O32/Hans_Sitt-100_Etudes_Op32-Book1/Hans_Sitt-100_Etudes_Op32-Book1-mids.zip",
+    "originalName": "Hans_Sitt-100_Etudes_Op32-Book1-6.mid",
+    "source": "Mutopia-2018/12/05-929 · 100 Etudes · 制谱 Erasmo Fernandes",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。改编谱沿用 CC BY-SA 2.5。"
+  },
+  {
+    "id": "sitt11",
+    "category": "小提琴练习曲",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "小提琴"
+    ],
+    "skills": [
+      "快速音群",
+      "音阶"
+    ],
+    "title": "A大调小提琴练习曲·第11首",
+    "composer": "西特",
+    "opus": "Op.32 No.11",
+    "scope": "全曲",
+    "file": "sources/collection/sitt11.mid",
+    "sha256": "67308ea2e5a9285668eae680014fee5e4b1912fbd0217cbd88dcdfc966f66de1",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=929",
+    "download": "https://www.mutopiaproject.org/ftp/SittH/O32/Hans_Sitt-100_Etudes_Op32-Book1/Hans_Sitt-100_Etudes_Op32-Book1-mids.zip",
+    "originalName": "Hans_Sitt-100_Etudes_Op32-Book1-10.mid",
+    "source": "Mutopia-2018/12/05-929 · 100 Etudes · 制谱 Erasmo Fernandes",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。改编谱沿用 CC BY-SA 2.5。"
+  },
+  {
+    "id": "sitt12",
+    "category": "小提琴练习曲",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "小提琴"
+    ],
+    "skills": [
+      "三连音",
+      "跳进"
+    ],
+    "title": "C大调小提琴练习曲·第12首",
+    "composer": "西特",
+    "opus": "Op.32 No.12",
+    "scope": "全曲",
+    "file": "sources/collection/sitt12.mid",
+    "sha256": "dd913565c372e0621eedd8661e5fc7a39a91a5c840701b2433d0f043a1a889f3",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=929",
+    "download": "https://www.mutopiaproject.org/ftp/SittH/O32/Hans_Sitt-100_Etudes_Op32-Book1/Hans_Sitt-100_Etudes_Op32-Book1-mids.zip",
+    "originalName": "Hans_Sitt-100_Etudes_Op32-Book1-11.mid",
+    "source": "Mutopia-2018/12/05-929 · 100 Etudes · 制谱 Erasmo Fernandes",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。改编谱沿用 CC BY-SA 2.5。"
+  },
+  {
+    "id": "mu295",
+    "category": "贝多芬",
+    "period": "古典主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "旋律伴奏",
+      "持续音"
+    ],
+    "title": "悲怆奏鸣曲·第二乐章",
+    "composer": "贝多芬",
+    "opus": "Op.13",
+    "scope": "全乐章",
+    "file": "sources/collection/mu295.mid",
+    "sha256": "92c685ca98001473bcc21fa98110cc125ab489c1bf49be185e062d204a268492",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=295",
+    "download": "https://www.mutopiaproject.org/ftp/BeethovenLv/O13/pathetique-2/pathetique-2.mid",
+    "originalName": "pathetique-2.mid",
+    "source": "Mutopia-2011/10/25-295 · Sonata No. 8 “Pathétique” (2nd Movement: Adagio cantabile) · 制谱 Chris Sawer",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。"
+  },
+  {
+    "id": "mu912",
+    "category": "贝多芬",
+    "period": "古典主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "旋律伴奏",
+      "换把"
+    ],
+    "title": "第19钢琴奏鸣曲·第一乐章",
+    "composer": "贝多芬",
+    "opus": "Op.49 No.1",
+    "scope": "全乐章",
+    "file": "sources/collection/mu912.mid",
+    "sha256": "ba6c0d49597a2d3d7f883448b9a8debce65db19f5e36922286c011bed22783ea",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=912",
+    "download": "https://www.mutopiaproject.org/ftp/BeethovenLv/O49/LVB_Sonate_49no1_1/LVB_Sonate_49no1_1.mid",
+    "originalName": "LVB_Sonate_49no1_1.mid",
+    "source": "Mutopia-2017/07/06-912 · Sonata No. 19 (1st Movement: Andante) · 制谱 Stelios Samelis",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。按 MIDI 顺序，反复段奏一次。",
+    "pickup": 192
+  },
+  {
+    "id": "mu777",
+    "category": "贝多芬",
+    "period": "古典主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "附点节奏",
+      "换把"
+    ],
+    "title": "第20钢琴奏鸣曲·第二乐章",
+    "composer": "贝多芬",
+    "opus": "Op.49 No.2",
+    "scope": "全乐章",
+    "file": "sources/collection/mu777.mid",
+    "sha256": "bbc781ca46ebd2e22e4fc9976a5fd5647c1da43dc7d545525c4b87d0244e251f",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=777",
+    "download": "https://www.mutopiaproject.org/ftp/BeethovenLv/O49/LVB_Sonate_49no2_2/LVB_Sonate_49no2_2.mid",
+    "originalName": "LVB_Sonate_49no2_2.mid",
+    "source": "Mutopia-2006/06/05-777 · Sonata No. 20 (2nd Movement: Tempo di Menuetto) · 制谱 Stelios Samelis",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。",
+    "pickup": 384
+  },
+  {
+    "id": "mu956",
+    "category": "贝多芬",
+    "period": "古典主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "旋律伴奏",
+      "分解和弦"
+    ],
+    "title": "第25钢琴奏鸣曲·第二乐章",
+    "composer": "贝多芬",
+    "opus": "Op.79",
+    "scope": "全乐章",
+    "file": "sources/collection/mu956.mid",
+    "sha256": "3fca23a26a81e0b98a2d29ee11db2a9715889717eb1107426e8f80929318a575",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=956",
+    "download": "https://www.mutopiaproject.org/ftp/BeethovenLv/O79/LVB_Sonate_79_2/LVB_Sonate_79_2.mid",
+    "originalName": "LVB_Sonate_79_2.mid",
+    "source": "Mutopia-2007/04/15-956 · Sonata No. 25 (2nd Movement: Andante) · 制谱 Stelios Samelis",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。",
+    "padEnd": true
+  },
+  {
+    "id": "mu108",
+    "category": "莫扎特",
+    "period": "古典主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "快速音群",
+      "和弦"
+    ],
+    "title": "土耳其进行曲",
+    "composer": "莫扎特",
+    "opus": "K.331",
+    "scope": "全乐章",
+    "file": "sources/collection/mu108.mid",
+    "sha256": "c14299cbdd34c8b2081da84dc06519ef8a52a0d589ee53c758d28b8e3d727d1c",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=108",
+    "download": "https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_3_RondoAllaTurca/KV331_3_RondoAllaTurca.mid",
+    "originalName": "KV331_3_RondoAllaTurca.mid",
+    "source": "Mutopia-2015/08/13-108 · Sonate Opus KV 331 - Rondo Alla Turca · 制谱 Rune Zedeler and Chris Sawer",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。反复段只奏一次，采用第二结尾，跳过原 MIDI 的第一结尾。",
+    "pickup": 384,
+    "segments": [
+      [
+        0,
+        73344
+      ],
+      [
+        73728,
+        97920
+      ]
+    ]
+  },
+  {
+    "id": "mu998",
+    "category": "莫扎特",
+    "period": "古典主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "音阶",
+      "分解和弦"
+    ],
+    "title": "C大调钢琴奏鸣曲·第一乐章",
+    "composer": "莫扎特",
+    "opus": "K.545",
+    "scope": "全乐章",
+    "file": "sources/collection/mu998.mid",
+    "sha256": "54e510ba1e5865aeedc4e96bf70b83c93ecddf5b66660033ef98a5a8204ab02d",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=998",
+    "download": "https://www.mutopiaproject.org/ftp/MozartWA/KV545/K545-1/K545-1.mid",
+    "originalName": "K545-1.mid",
+    "source": "Mutopia-2013/09/01-998 · Sonata Facile - First movement · 制谱 Alejandro Sierra",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。反复段只奏一次。改编谱沿用 CC BY-SA 3.0。",
+    "padEnd": true
+  },
+  {
+    "id": "mu1770",
+    "category": "莫扎特",
+    "period": "古典主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "三拍子",
+      "旋律伴奏"
+    ],
+    "title": "F大调小步舞曲",
+    "composer": "莫扎特",
+    "opus": "K.2",
+    "scope": "全曲",
+    "file": "sources/collection/mu1770.mid",
+    "sha256": "7446008d77c7237d814b64f698e8fadbb3ee1e7bf914a8dd643ee9f99523d120",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1770",
+    "download": "https://www.mutopiaproject.org/ftp/MozartWA/KV2/menuet_k2/menuet_k2.mid",
+    "originalName": "menuet_k2.mid",
+    "source": "Mutopia-2016/11/30-1770 · Menuett N°2 fûr das Pianoforte Kôch Verz N°2 · 制谱 Nicolas Morant",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。按 MIDI 顺序，反复段奏一次。"
+  },
+  {
+    "id": "mu900",
+    "category": "莫扎特",
+    "period": "古典主义时期",
+    "instruments": [
+      "弦乐合奏"
+    ],
+    "skills": [
+      "和弦",
+      "跳进"
+    ],
+    "title": "G大调弦乐小夜曲·第一乐章",
+    "composer": "莫扎特",
+    "opus": "K.525",
+    "scope": "全乐章",
+    "file": "sources/collection/mu900.mid",
+    "sha256": "f8b6dc991df6e90e2e2e11d561ab2cf8fec47beda747c69984c3fef4b539506b",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=900",
+    "download": "https://www.mutopiaproject.org/ftp/MozartWA/KV525/eine-kleine-nachtmusik-mvt1/eine-kleine-nachtmusik-mvt1.mid",
+    "originalName": "eine-kleine-nachtmusik-mvt1.mid",
+    "source": "Mutopia-2007/01/01-900 · Eine kleine Nachtmusik (1st movement) · 制谱 Anonymous",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。按 MIDI 顺序，反复段奏一次。",
+    "padEnd": true,
+    "melodyTrack": 1
+  },
+  {
+    "id": "mu468",
+    "category": "肖邦",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "持续音"
+    ],
+    "title": "E小调前奏曲",
+    "composer": "肖邦",
+    "opus": "Op.28 No.4",
+    "scope": "全曲",
+    "file": "sources/collection/mu468.mid",
+    "sha256": "c1d7e05aa4e6e2baeec2e9108402a969c16d5df302b82fd66d110634697f2e3b",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=468",
+    "download": "https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-4/Chop-28-4.mid",
+    "originalName": "Chop-28-4.mid",
+    "source": "Mutopia-2016/10/28-468 · Prelude: Op. 28, No. 4 ('Suffocation') · 制谱 Magnus Lewis-Smith",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。",
+    "pickup": 384
+  },
+  {
+    "id": "mu470",
+    "category": "肖邦",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "三拍子"
+    ],
+    "title": "A大调前奏曲",
+    "composer": "肖邦",
+    "opus": "Op.28 No.7",
+    "scope": "全曲",
+    "file": "sources/collection/mu470.mid",
+    "sha256": "6eed7f2185afd852f01d695e50db84cdb4c8742de1a26294dc3202569346ef36",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=470",
+    "download": "https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-7/Chop-28-7.mid",
+    "originalName": "Chop-28-7.mid",
+    "source": "Mutopia-2015/01/17-470 · Prelude: Op. 28, No. 7 · 制谱 Magnus Lewis-Smith",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。",
+    "pickup": 384
+  },
+  {
+    "id": "mu471",
+    "category": "肖邦",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "持续音",
+      "旋律伴奏"
+    ],
+    "title": "雨滴前奏曲",
+    "composer": "肖邦",
+    "opus": "Op.28 No.15",
+    "scope": "全曲",
+    "file": "sources/collection/mu471.mid",
+    "sha256": "bb9532e59bee378a42f0c53b64bf223ba4d6e261e00c1e2efb3ed8e023833bd9",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=471",
+    "download": "https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-15/Chop-28-15.mid",
+    "originalName": "Chop-28-15.mid",
+    "source": "Mutopia-2015/01/16-471 · Prelude: Op. 28, No. 15 · 制谱 Magnus Lewis-Smith",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。"
+  },
+  {
+    "id": "mu1682",
+    "category": "肖邦",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "三拍子",
+      "附点节奏"
+    ],
+    "title": "升G小调玛祖卡",
+    "composer": "肖邦",
+    "opus": "Op.33 No.1",
+    "scope": "全曲",
+    "file": "sources/collection/mu1682.mid",
+    "sha256": "1c3ea35975c2e6303756b420e8ba1b19983bec6ada15f954c0efc974a8fc804b",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1682",
+    "download": "https://www.mutopiaproject.org/ftp/ChopinFF/O33/Mazurka-Op33-No1/Mazurka-Op33-No1.mid",
+    "originalName": "Mazurka-Op33-No1.mid",
+    "source": "Mutopia-2009/06/21-1682 · Mazurka: Op.33, No.1 · 制谱 Ryan Prince",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。",
+    "pickup": 384
+  },
+  {
+    "id": "mu1590",
+    "category": "肖邦",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "旋律伴奏",
+      "快速音群"
+    ],
+    "title": "降E大调夜曲",
+    "composer": "肖邦",
+    "opus": "Op.9 No.2",
+    "scope": "全曲",
+    "file": "sources/collection/mu1590.mid",
+    "sha256": "e202d3941ce5f26397f57f59f0e2e4e3ad9e19061fa3c4dc596c5ee6a6a2548e",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590",
+    "download": "https://www.mutopiaproject.org/ftp/ChopinFF/O9/chopin_nocturne_op9_n2/chopin_nocturne_op9_n2.mid",
+    "originalName": "chopin_nocturne_op9_n2.mid",
+    "source": "Mutopia-2014/12/18-1590 · Nocturne · 制谱 Renato Biolcati Rinaldi",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。第 32 小节为自由华彩，分为 32a–32d 四个计时段。改编谱沿用 CC BY-SA 3.0。",
+    "pickup": 192,
+    "measureNames": [
+      "弱起",
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      "32a",
+      "32b",
+      "32c",
+      "32d",
+      33,
+      34
+    ]
+  },
+  {
+    "id": "mu1679",
+    "category": "门德尔松",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "旋律伴奏",
+      "分解和弦"
+    ],
+    "title": "无词歌·威尼斯船歌",
+    "composer": "门德尔松",
+    "opus": "Op.19 No.6",
+    "scope": "全曲",
+    "file": "sources/collection/mu1679.mid",
+    "sha256": "5802613dedb30041f5045b3f16bb31e336a7acaedd2d0764121537fa5ab95816",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1679",
+    "download": "https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O19/Lieder-ohne-Worte-Venetianisches-Gondellied-Op19-No6/Lieder-ohne-Worte-Venetianisches-Gondellied-Op19-No6.mid",
+    "originalName": "Lieder-ohne-Worte-Venetianisches-Gondellied-Op19-No6.mid",
+    "source": "Mutopia-2009/06/12-1679 · Lieder ohne Worte: Venetianisches Gondellied, Op.19 No.6 · 制谱 Ryan Prince",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "credit": "据所列数字谱改编为尤克里里四线谱。"
+  },
+  {
+    "id": "mu592",
+    "category": "门德尔松",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "快速音群",
+      "旋律伴奏"
+    ],
+    "title": "无词歌·民歌",
+    "composer": "门德尔松",
+    "opus": "Op.53 No.5",
+    "scope": "全曲",
+    "file": "sources/collection/mu592.mid",
+    "sha256": "83acfe599f76c69fa919ae1fbfb5125db37743d1cb5ce227d71d4b1d2ab27520",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=592",
+    "download": "https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O53/SongWW_opus53no5/SongWW_opus53no5.mid",
+    "originalName": "SongWW_opus53no5.mid",
+    "source": "Mutopia-2005/08/18-592 · Lied Ohne Worte - Opus 53, No. 5 - Volkslied · 制谱 Stelios Samelis",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。",
+    "pickup": 192
+  },
+  {
+    "id": "mu1744",
+    "category": "门德尔松",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "旋律伴奏",
+      "双音"
+    ],
+    "title": "无词歌·富于表情的行板",
+    "composer": "门德尔松",
+    "opus": "Op.85 No.1",
+    "scope": "全曲",
+    "file": "sources/collection/mu1744.mid",
+    "sha256": "8787c94a71a6a0d847a724249ebe37e35522425d0bfe2fa6f1193ea8201c8a3b",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1744",
+    "download": "https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O85/LiederOhneWorte_-_Op85_No1/LiederOhneWorte_-_Op85_No1.mid",
+    "originalName": "LiederOhneWorte_-_Op85_No1.mid",
+    "source": "Mutopia-2010/02/28-1744 · Lieder ohne Worte, Op.85 No.1 · 制谱 Ryan Prince",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。"
+  },
+  {
+    "id": "mu37",
+    "category": "其他古典作品",
+    "period": "近现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "持续音"
+    ],
+    "title": "第一号吉姆诺佩迪",
+    "composer": "萨蒂",
+    "opus": "Gymnopédie No.1",
+    "scope": "全曲",
+    "file": "sources/collection/mu37.mid",
+    "sha256": "09ce7337b4bf42ba12e1aa64b4c7dc7fcfa6455f1070cb12f8880a755df97384",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37",
+    "download": "https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_1/gymnopedie_1.mid",
+    "originalName": "gymnopedie_1.mid",
+    "source": "Mutopia-2014/12/14-37 · Gymnopédie No. 1 · 制谱 Evin Robertson",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。依据两房记号展开第 1–31 小节及各自的八小节结尾。",
+    "segments": [
+      [
+        0,
+        44928
+      ],
+      [
+        0,
+        35712
+      ],
+      [
+        44928,
+        54144
+      ]
+    ]
+  },
+  {
+    "id": "mu1778",
+    "category": "其他古典作品",
+    "period": "近现代",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "分解和弦",
+      "持续音"
+    ],
+    "title": "贝加莫组曲·月光",
+    "composer": "德彪西",
+    "opus": "L.75 No.3",
+    "scope": "全曲",
+    "file": "sources/collection/mu1778.mid",
+    "sha256": "4eee9a1546ffde1ff74cb9824ba0e57cbc821185a15185bfea9faed97820bf8c",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1778",
+    "download": "https://www.mutopiaproject.org/ftp/DebussyC/L75/debussy_Ste_Bergamesq_Clair/debussy_Ste_Bergamesq_Clair.mid",
+    "originalName": "debussy_Ste_Bergamesq_Clair.mid",
+    "source": "Mutopia-2010/12/21-1778 · Suite Bergamasque: Clair de Lune · 制谱 Keith OHara",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。",
+    "padEnd": true
+  },
+  {
+    "id": "mu1037",
+    "category": "其他古典作品",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "声乐",
+      "钢琴"
+    ],
+    "skills": [
+      "旋律伴奏",
+      "三拍子"
+    ],
+    "title": "摇篮曲",
+    "composer": "勃拉姆斯",
+    "opus": "Op.49 No.4",
+    "scope": "全曲",
+    "file": "sources/collection/mu1037.mid",
+    "sha256": "0ca12af297a5b55228dff2428a157b2811ff3f4e88098ad4f9edce1e3964aef1",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1037",
+    "download": "https://www.mutopiaproject.org/ftp/BrahmsJ/O49/Wiegenlied/Wiegenlied-mids.zip",
+    "originalName": "Wiegenlied.mid",
+    "source": "Mutopia-2007/11/04-1037 · Wiegenlied · 制谱 森 章吾",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。保留一遍主旋律和钢琴伴奏。",
+    "pickup": 192
+  },
+  {
+    "id": "mu1023",
+    "category": "其他古典作品",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "附点节奏",
+      "跳进"
+    ],
+    "title": "F小调音乐瞬间",
+    "composer": "舒伯特",
+    "opus": "D.780 No.3",
+    "scope": "全曲",
+    "file": "sources/collection/mu1023.mid",
+    "sha256": "77b5ccc3a0f33128f9f4c162743d6a484bbfaa952206b69584a4c14bafc60358",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1023",
+    "download": "https://www.mutopiaproject.org/ftp/SchubertF/D780/MomentsNo3/MomentsNo3.mid",
+    "originalName": "MomentsNo3.mid",
+    "source": "Mutopia-2007/08/11-1023 · Moments Musicaux No. 3 in F Minor · 制谱 Claude Chaudron",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。"
+  },
+  {
+    "id": "mu504",
+    "category": "其他古典作品",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "变速",
+      "持续音"
+    ],
+    "title": "童年情景·梦幻曲",
+    "composer": "舒曼",
+    "opus": "Op.15 No.7",
+    "scope": "全曲",
+    "file": "sources/collection/mu504.mid",
+    "sha256": "6e0045d5783ff28dedcf05813074fe407ca3846e5e2a7246f2793ac5614e4851",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=504",
+    "download": "https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No07/SchumannOp15No07.mid",
+    "originalName": "SchumannOp15No07.mid",
+    "source": "Mutopia-2005/12/27-504 · Kinderscenen - Traümerei · 制谱 Ying-Chun Liu",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。按 MIDI 顺序，反复段奏一次。",
+    "pickup": 384
+  },
+  {
+    "id": "mu354",
+    "category": "其他古典作品",
+    "period": "浪漫主义时期",
+    "instruments": [
+      "钢琴"
+    ],
+    "skills": [
+      "三连音",
+      "旋律伴奏"
+    ],
+    "title": "童年情景·异国和异国的人们",
+    "composer": "舒曼",
+    "opus": "Op.15 No.1",
+    "scope": "全曲",
+    "file": "sources/collection/mu354.mid",
+    "sha256": "e58e708afe8b31c634a0e9f3354a4ed94670e929d82926f7ff49dea3ebe146c2",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=354",
+    "download": "https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No01/SchumannOp15No01.mid",
+    "originalName": "SchumannOp15No01.mid",
+    "source": "Mutopia-2006/01/01-354 · Kinderscenen - Von fremden Ländern und Menschen · 制谱 Ying-Chun Liu",
+    "license": "Public Domain",
+    "licenseUrl": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credit": "据所列数字谱改编为尤克里里四线谱。按 MIDI 顺序，反复段奏一次。"
+  },
+  {
+    "id": "drill1",
+    "category": "原创基本功练习",
+    "period": "基础训练",
+    "instruments": [
+      "尤克里里"
+    ],
+    "skills": [
+      "半音",
+      "换把"
+    ],
+    "title": "四指半音阶",
+    "composer": "基础练习",
+    "opus": "练习 1",
+    "scope": "全曲",
+    "file": "sources/studies/drill1.musicxml",
+    "source": "弦页 · 原创尤克里里基本功练习",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "原创 MusicXML 教学谱，按四级难度改编。"
+  },
+  {
+    "id": "drill2",
+    "category": "原创基本功练习",
+    "period": "基础训练",
+    "instruments": [
+      "尤克里里"
+    ],
+    "skills": [
+      "双音",
+      "音阶"
+    ],
+    "title": "三度双音进行",
+    "composer": "基础练习",
+    "opus": "练习 2",
+    "scope": "全曲",
+    "file": "sources/studies/drill2.musicxml",
+    "source": "弦页 · 原创尤克里里基本功练习",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "原创 MusicXML 教学谱，按四级难度改编。"
+  },
+  {
+    "id": "drill3",
+    "category": "原创基本功练习",
+    "period": "基础训练",
+    "instruments": [
+      "尤克里里"
+    ],
+    "skills": [
+      "切分节奏",
+      "休止"
+    ],
+    "title": "切分节奏与休止",
+    "composer": "基础练习",
+    "opus": "练习 3",
+    "scope": "全曲",
+    "file": "sources/studies/drill3.musicxml",
+    "source": "弦页 · 原创尤克里里基本功练习",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "原创 MusicXML 教学谱，按四级难度改编。"
+  },
+  {
+    "id": "drill4",
+    "category": "原创基本功练习",
+    "period": "基础训练",
+    "instruments": [
+      "尤克里里"
+    ],
+    "skills": [
+      "三连音",
+      "换弦"
+    ],
+    "title": "三连音轮拨",
+    "composer": "基础练习",
+    "opus": "练习 4",
+    "scope": "全曲",
+    "file": "sources/studies/drill4.musicxml",
+    "source": "弦页 · 原创尤克里里基本功练习",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "原创 MusicXML 教学谱，按四级难度改编。"
+  },
+  {
+    "id": "drill5",
+    "category": "原创基本功练习",
+    "period": "基础训练",
+    "instruments": [
+      "尤克里里"
+    ],
+    "skills": [
+      "持续音",
+      "旋律伴奏"
+    ],
+    "title": "空弦持续音与旋律",
+    "composer": "基础练习",
+    "opus": "练习 5",
+    "scope": "全曲",
+    "file": "sources/studies/drill5.musicxml",
+    "source": "弦页 · 原创尤克里里基本功练习",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "原创 MusicXML 教学谱，按四级难度改编。"
+  },
+  {
+    "id": "drill6",
+    "category": "原创基本功练习",
+    "period": "基础训练",
+    "instruments": [
+      "尤克里里"
+    ],
+    "skills": [
+      "跳进",
+      "换把"
+    ],
+    "title": "高把位跳进与回落",
+    "composer": "基础练习",
+    "opus": "练习 6",
+    "scope": "全曲",
+    "file": "sources/studies/drill6.musicxml",
+    "source": "弦页 · 原创尤克里里基本功练习",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "原创 MusicXML 教学谱，按四级难度改编。"
+  }
+]

@@ -54,6 +54,28 @@
     let state=last.sort((a,b)=>a.cost-b.cost)[0];
     for(let j=groups.length-1;j>=0;j--,state=state.prev) groups[j].lead=state.n;
   }
+  // Only for explicitly selected vocal/lead parts. A piano fill may take over
+  // before/after the vocal or during a break of at least two quarter notes.
+  function featured(groups,score) {
+    let next=Infinity,held=-Infinity;
+    for(let i=groups.length-1;i>=0;i--){
+      const g=groups[i];
+      g.nextVocal=next;
+      if(g.notes.some(n=>n.track===score.melodyTrack)) next=g.tick;
+    }
+    for(const g of groups){
+      const vocal=g.notes.find(n=>n.track===score.melodyTrack);
+      const fill=g.nextVocal-held>=score.ppq*2 && g.notes.find(n=>
+        n.track===score.instrumentalTrack&&n.end<=g.nextVocal);
+      const lead=vocal||fill;
+      g.featured=!!lead && g.tick>=held;
+      if(g.featured){
+        g.lead=lead;
+        if(vocal) held=lead.end;
+      }
+      delete g.nextVocal;
+    }
+  }
   function extract(score) {
     const ppq=score.ppq;
     if(!(ppq>0)||!score.notes?.length) throw Error('原谱没有可编配的音符');
@@ -85,7 +107,10 @@
       groups.at(-1).notes.push(n);
     }
     melody(groups,score.melodyTrack);
-    return {ppq,notes,groups,bars,clock:timeline(score),end:bounds.at(-1),melodyTrack:score.melodyTrack};
+    const ballad=score.ballad?Ballad.prepare(score,groups):null;
+    if(!ballad&&score.featuredMelody&&score.melodyTrack!=null) featured(groups,score);
+    return {ppq,notes,groups,bars,clock:timeline(score),end:bounds.at(-1),melodyTrack:score.melodyTrack,
+      ballad,ornaments:score.featuredMelody};
   }
   window.Structure={extract,timeline};
 })();

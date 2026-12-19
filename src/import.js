@@ -86,7 +86,22 @@
     }
   }
 
-  function parseMidi(bytes, name = '乐谱.mid') {
+  // Keep original event indices in the file. Only the opt-in vocal reader
+  // splits shared MIDI tracks or MusicXML parts into selectable lanes.
+  function lanes(score,split){
+    const ids=new Map();
+    return (track,voice)=>{
+      if(!split)return track;
+      const key=track+'/'+voice;
+      if(!ids.has(key)){
+        const id=ids.size;
+        ids.set(key,id);
+        (score.lanes??=[]).push({track,voice,name:score.trackNames?.[track]||''});
+      }
+      return ids.get(key);
+    };
+  }
+  function parseMidi(bytes, name = '乐谱.mid',split=false) {
     let midi;
     try {
       midi = root.MIDIFile.parseMidi(new MidiBytes(bytes));
@@ -98,9 +113,12 @@
     check(header.ticksPerBeat, '请使用按拍计时的 MIDI，暂不支持 SMPTE 时间码。');
     check(tracks.length === header.numTracks, 'MIDI 音轨不完整。');
     const score = base(name, 'MIDI');
+    const lane=lanes(score,split);
     score.ppq = header.ticksPerBeat;
     let endTick = 0;
     tracks.forEach((events, track) => {
+      const label=events.find(e=>e.type==='trackName')?.text;
+      if(label)(score.trackNames??={})[track]=label;
       let tick = 0;
       const active = new Map(), pedal = new Set(), ringing = new Map();
       function release(channel) {
@@ -126,7 +144,7 @@
         check(e.noteNumber <= 127 && e.velocity <= 127, 'MIDI 音符事件损坏。');
         const key = channel * 128 + e.noteNumber;
         if (e.type === 'noteOn') {
-          const note = [tick, 0, e.noteNumber, track, e.velocity];
+          const note = [tick, 0, e.noteNumber, lane(track,channel+1), e.velocity];
           check(score.notes.length < MAX_NOTES, '音符过多，请分段导入。');
           score.notes.push(note);
           if (!active.has(key)) active.set(key, []);
@@ -232,10 +250,11 @@
     return ppq;
   }
 
-  function parseMusicXML(bytes, name) {
+  function parseMusicXML(bytes, name,split=false) {
     const xml = decodeXML(bytes);
     check(['score-partwise', 'score-timewise'].includes(xml.localName), '请选择 MusicXML 分谱或总谱文件。');
     const score = base(name, 'MusicXML');
+    const lane=lanes(score,split);
     score.title = text(child(xml, 'work'), 'work-title') || text(xml, 'movement-title') || score.title;
     score.opus = text(child(xml, 'work'), 'work-number');
     score.composer = all(xml, 'creator').find(el => el.getAttribute('type') === 'composer')?.textContent.trim() || score.composer;
@@ -244,6 +263,8 @@
     const rows = [];
     if (xml.localName === 'score-partwise') {
       all(xml, 'part').forEach((part, index) => {
+        const def=all(xml,'score-part').find(p=>p.getAttribute('id')===part.getAttribute('id'));
+        if(def)(score.trackNames??={})[index]=text(def,'part-name');
         all(part, 'measure').forEach((measure, i) => {
           (rows[i] ||= []).push({ index, measure, part: measure });
         });
@@ -323,7 +344,7 @@
             } else {
               const dynamic = Number(el.getAttribute('dynamics'));
               const velocity = dynamic > 0 ? Math.min(127, Math.max(1, Math.round(dynamic * .9))) : 90;
-              note = [tick, Math.round(off) - tick, midi, index, velocity];
+              note = [tick, Math.round(off) - tick, midi, lane(index,text(el,'voice')||'1'), velocity];
               check(score.notes.length < MAX_NOTES, '音符过多，请分段导入。');
               score.notes.push(note);
             }
@@ -340,14 +361,14 @@
     return finish(score);
   }
 
-  async function read(file) {
+  async function read(file,split=false) {
     check(file && file.size, '请选择非空的 MIDI 或 MusicXML 文件。');
     check(file.size <= MAX_BYTES, '文件过大，请将乐谱分段后再导入（上限 16 MB）。');
     const bytes = new Uint8Array(await file.arrayBuffer());
-    if (String.fromCharCode(...bytes.subarray(0, 4)) === 'MThd') return parseMidi(bytes, file.name);
-    if (bytes[0] === 80 && bytes[1] === 75) return parseMusicXML(unpack(bytes), file.name);
+    if (String.fromCharCode(...bytes.subarray(0, 4)) === 'MThd') return parseMidi(bytes, file.name,split);
+    if (bytes[0] === 80 && bytes[1] === 75) return parseMusicXML(unpack(bytes), file.name,split);
     if (/\.midi?$/i.test(file.name)) throw new Error('无效的 MIDI 文件头。');
-    return parseMusicXML(bytes, file.name);
+    return parseMusicXML(bytes, file.name,split);
   }
 
   root.ScoreImport = { read, parseMidi, parseMusicXML };

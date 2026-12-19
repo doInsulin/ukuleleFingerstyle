@@ -2,3 +2,4 @@
 # Keep the original score files byte-for-byte identical for hash verification.
 sources/** -text
 vendor/** -text
+*.wav binary

@@ -217,6 +217,8 @@
         if(c.den===2) line(svg,x,top+69,x,top+88,1.5);
         for(const n of c.notes) {
           const y=top+(n.string-1)*15;
+          if(n.technique && n.tick===c.tick)
+            label(svg,n.technique,x-(n.fret>9?13:10),y-4,9,700,{'class':'technique'});
           if(n.finger && n.tick===c.tick)
             label(svg,n.finger,x+(n.fret>9?11.1:7.1),y-5,10,500,{'font-style':'italic'});
           if (c.tick+c.length<n.tick+n.duration) {
@@ -291,13 +293,13 @@
           if(entry.isIntersecting&&entry.target.isConnected) this.paint(entry.target.row);
       },{root:scroll,rootMargin:'450px 0px'});
     }
-    render(structure,result,zoom,first,printing=false) {
+    render(structure,result,zoom,first,printing=false,names) {
       this.observer.disconnect();
       this.el.replaceChildren();
       this.current=null;
       this.structure=structure;
       const measures=buildMeasures(structure,result);
-      for(const m of measures) m.displayNumber=m.index+first;
+      for(const m of measures) m.displayNumber=names?.[m.index]??(m.index+first);
       const w=printing ? 860 : Math.max(330,this.el.clientWidth/zoom);
       this.rows=systems(measures,w);
       for(const row of this.rows) {

@@ -18,15 +18,15 @@ async function verify() {
     page.on('console',msg=>{if(msg.type()==='error') errors.push(msg.text());});
     const $=s=>page.locator(s);
     await page.goto(pathToFileURL(resolve(__dirname,'../index.html')).href);
-    assert.equal(await $('#tracks .track').count(),10);
+    assert.equal(await $('#tracks .track').count(),68+await page.evaluate(()=>SCORES.filter(s=>s.localEdition).length));
     assert.equal(await $('#title').textContent(),'恰空');
     assert.equal(await $('#total').textContent(),'12:50');
     assert.equal(await $('#notation svg').first().locator('.vf-stave path').count(),4);
     assert.ok(await $('.diagram').count()>0);
     await $('#search').fill('BWV');
-    assert.equal(await $('.track').count(),3);
+    assert.equal(await $('.track').count(),11);
     await $('#search').fill('月光');
-    assert.equal(await $('.track').count(),1);
+    assert.equal(await $('.track').count(),2);
     await $('#search').clear();
     await $('#bigger').click();
     assert.equal(await $('#zoom').textContent(),'110%');
@@ -52,7 +52,7 @@ async function verify() {
     await $('#settings').click();
     await $('#frets').selectOption('12');
     await $('#transpose').selectOption('3');
-    await $('.primary').click();
+    await $('#configForm .primary').click();
     assert.match(await $('#tuning').innerText(),/12 品.*\+3/);
     async function exported() {
       const downloading=page.waitForEvent('download');
@@ -71,7 +71,7 @@ async function verify() {
       (n.pitch-3-out.source.notes[n.sourceId][2])%12===0));
     await $('#settings').click();
     await $('#reset').click();
-    await $('.primary').click();
+    await $('#configForm .primary').click();
     const pdf=await page.pdf({preferCSSPageSize:true});
     const count=(pdf.toString('latin1').match(/\/Type\s*\/Page\b/g)||[]).length;
     assert.ok(count>8&&count<50,'打印页数 '+count);
@@ -128,7 +128,7 @@ async function verify() {
     assert.equal(await $('#title').textContent(),'C大调音阶练习');
     assert.ok((await $('#workspace').boundingBox()).width>=380);
     assert.deepEqual(errors,[]);
-    console.log('file:// 离线 UI、检索、播放、高亮、设置、导出、打印、40 种谱面与导入验证通过');
+    console.log('file:// 离线 UI、检索、播放、高亮、设置、导出、打印、全曲库谱面与导入验证通过');
   } finally {await browser.close();}
 }
 verify().catch(e=>{console.error(e);process.exitCode=1;});

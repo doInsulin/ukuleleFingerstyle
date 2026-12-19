@@ -1,0 +1,25 @@
+// Requests have no notes. Never add these to SCORES or count them as arrangements.
+window.REQUESTS = [
+  {"id":"request-1","title":"晴天","singer":"周杰伦","category":"华语流行"},
+  {"id":"request-2","title":"七里香","singer":"周杰伦","category":"华语流行"},
+  {"id":"request-3","title":"稻香","singer":"周杰伦","category":"华语流行"},
+  {"id":"request-4","title":"青花瓷","singer":"周杰伦","category":"华语流行"},
+  {"id":"request-5","title":"蒲公英的约定","singer":"周杰伦","category":"华语流行"},
+  {"id":"request-6","title":"不能说的秘密","singer":"周杰伦","category":"华语流行"},
+  {"id":"request-7","title":"江南","singer":"林俊杰","category":"华语流行"},
+  {"id":"request-8","title":"修炼爱情","singer":"林俊杰","category":"华语流行"},
+  {"id":"request-9","title":"她说","singer":"林俊杰","category":"华语流行"},
+  {"id":"request-10","title":"十年","singer":"陈奕迅","category":"华语流行"},
+  {"id":"request-11","title":"好久不见","singer":"陈奕迅","category":"华语流行"},
+  {"id":"request-12","title":"遇见","singer":"孙燕姿","category":"华语流行"},
+  {"id":"request-13","title":"天黑黑","singer":"孙燕姿","category":"华语流行"},
+  {"id":"request-14","title":"温柔","singer":"五月天","category":"华语流行"},
+  {"id":"request-15","title":"突然好想你","singer":"五月天","category":"华语流行"},
+  {"id":"request-16","title":"爱你","singer":"王心凌","category":"华语流行"},
+  {"id":"request-17","title":"童话","singer":"光良","category":"华语流行"},
+  {"id":"request-18","title":"勇气","singer":"梁静茹","category":"华语流行"},
+  {"id":"request-19","title":"小幸运","singer":"田馥甄","category":"华语流行"},
+  {"id":"request-20","title":"红豆","singer":"王菲","category":"华语流行"},
+  {"id":"request-21","title":"Last Christmas","singer":"Wham!","category":"圣诞音乐","aliases":["去年圣诞","上个圣诞节","威猛乐队"]},
+  {"id":"request-22","title":"All I Want for Christmas Is You","singer":"Mariah Carey","category":"圣诞音乐","aliases":["圣诞节我只想要你","圣诞节我想要的只有你","玛丽亚·凯莉"]}
+];

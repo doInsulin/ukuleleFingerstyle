@@ -209,3 +209,38 @@ dialog p {font-size:13px;line-height:1.8;color:#66645f;margin:9px 0;overflow-wra
   .system {break-inside:avoid;page-break-inside:avoid}
   #attribution a::after {content:" (" attr(href) ")"}
 }
+
+/* Curated catalogue filters */
+#requests {padding:7px 8px 10px;color:#736e65;font-size:13px}
+#requests summary {cursor:pointer;padding:5px 1px 8px}
+#requests button {display:block;width:100%;padding:8px;text-align:left;border-radius:8px;overflow-wrap:anywhere}
+#requests button:hover {background:var(--wash)}
+#requests small {display:block;color:#827969;margin-top:4px;font-size:12px}
+#ownedFile {max-width:100%;margin:9px 0}
+#parts select {max-width:65%}
+#owned {max-height:90dvh;overflow:auto}
+#balladFields input:not([type=checkbox]) {min-width:0;width:47%;padding:6px;border:1px solid var(--line);border-radius:6px}
+#firstCheck {font-size:13px;line-height:1.8;color:#9a4323}
+#pickupField[hidden] {display:none}
+#ownedError {color:#a74829}
+#ownedApply:disabled {opacity:.5}
+#filterOpen {margin-left:auto;gap:5px;font-size:13px;color:#63605a;min-height:26px}
+#filterOpen .icon {width:15px;height:15px}
+#filterOpen.filtered,#filterOpen:hover,#review {color:#aa4827}
+#review {font-size:12px;white-space:nowrap}
+#filters {width:min(620px,94vw);max-height:88dvh;padding:0 24px;overflow:auto;scrollbar-width:thin}
+#filters .dialog-top {position:sticky;top:0;background:white;padding:16px 0 7px;margin:0;z-index:1}
+#filters p {margin:0 0 16px}
+#filters fieldset {border:none;margin:0;padding:0 0 11px}
+#filters legend {font-weight:600;font-size:13px;margin-bottom:7px;padding:0}
+#filterFields button {padding:5px 11px;font-size:13px;border:1px solid #e4e2dc;border-radius:7px;margin:0 6px 6px 0}
+#filterFields button:hover {border-color:#cc8267}
+#filterFields button[aria-pressed=true] {color:#a84223;background:var(--wash);border-color:#e5a38a}
+#filterFields .field {font-size:13px;font-weight:600;padding:0 0 14px}
+#filters .actions {position:sticky;bottom:0;background:white;padding:13px 0 16px;border-top:1px solid var(--line);margin:0}
+#filterApply {min-width:120px}
+#about .attention,.track .words .pending {color:#a74829}
+@media(max-width:490px) {
+  .paper-top {flex-wrap:wrap;gap:5px}
+  #filters {padding:0 14px}
+}

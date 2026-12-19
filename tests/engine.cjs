@@ -5,7 +5,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 global.window = global;
 window.SCORES = [];
-for (const file of ['structure', 'arrange', 'fingering']) require('../src/' + file + '.js');
+for (const file of ['ballad','structure', 'arrange', 'fingering']) require('../src/' + file + '.js');
 const dir = path.resolve(__dirname, '../data');
 for (const file of fs.readdirSync(dir).sort()) if (file.endsWith('.js')) require(path.join(dir, file));
 
@@ -13,7 +13,9 @@ const tuning = [69, 64, 60, 67];
 const capacities = [1, 2, 3, 4], spans = [0, 2, 3, 4];
 assert.deepEqual(Arrangement.tuning, tuning);
 assert.deepEqual(Arrangement.levels.map(l => l.name), ['单音', '简易', '标准', '进阶']);
-assert.deepEqual(SCORES.map(p => p.id).sort(),
+assert.equal(SCORES.length,68);
+assert.equal(new Set(SCORES.map(p=>p.id)).size,68);
+assert.deepEqual(CATALOG.slice(0,10).map(p => p.id).sort(),
   ['caprice', 'cello', 'chaconne', 'cross', 'czardas', 'elise', 'moonlight', 'scale', 'spring', 'wtc']);
 const totals = { runs: 0, mapped: 0, kept: 0, held: 0 };
 

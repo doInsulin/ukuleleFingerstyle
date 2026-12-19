@@ -18,8 +18,10 @@
       </header>
       <button class="import" id="import" data-icon="upload">导入乐谱</button>
       <input type="file" id="file" hidden accept=".mid,.midi,.xml,.musicxml,.mxl">
-      <div class="search" data-icon="search"><input type="search" id="search" placeholder="搜索曲名或作曲家" aria-label="搜索曲名或作曲家"></div>
-      <div class="library-title"><h2>曲库</h2><span id="count">10</span></div>
+      <div class="search" data-icon="search"><input type="search" id="search" placeholder="曲名、歌手、作曲家或剧名" aria-label="搜索曲名、歌手、作曲家或剧名"></div>
+      <div class="library-title"><h2>曲库</h2><span id="count"></span>
+        <button id="filterOpen" data-icon="sliders" aria-haspopup="dialog">筛选</button>
+      </div>
       <nav aria-label="曲库" id="tracks"></nav>
     </aside>
     <main>
@@ -44,7 +46,7 @@
         <article id="paper">
           <div class="paper-top">
             <span class="setup" data-icon="tune"><span id="tuning"></span></span>
-            <button id="details" data-icon="info" title="曲谱来源与说明"><span id="range"></span></button>
+            <button id="details" data-icon="info" title="曲谱来源与说明"><span id="range"></span><strong id="review" hidden>待审核</strong></button>
           </div>
           <header id="heading">
             <h2 id="title"></h2>
@@ -81,6 +83,34 @@
       </div>
     </footer>
   </div>
+  <dialog id="owned" aria-labelledby="ownedTitle">
+    <form id="ownedForm">
+      <div class="dialog-top"><h2 id="ownedTitle"></h2><button type="button" data-close data-icon="close" class="tool" title="关闭"></button></div>
+      <p id="ownedHint"></p>
+      <p>暂无可随曲库分发的授权谱。请选择与曲名相符且有权使用的 MIDI、MusicXML 或 MXL，仅本次打开有效。</p>
+      <input id="ownedFile" required type="file" accept=".mid,.midi,.xml,.musicxml,.mxl">
+      <div id="parts" hidden>
+        <label class="field"><span id="leadLabel">人声主旋律</span><select id="vocal" required></select></label>
+        <label class="field">前奏与间奏<select id="fill"></select></label>
+        <p id="partHelp">优先选独立人声轨。器乐轨只在开头、结尾或人声休止至少两拍时接入。合并声部的单轨谱取高声部，请核对旋律。</p>
+        <div id="balladFields" hidden>
+          <p>请选择已核对的独立单音声部。器乐轨只补入主旋律休止处。谱中若有反复，请先展开。</p>
+          <p id="fileSummary"></p>
+          <label class="field" id="pickupField">弱起时长（四分音符数）<input id="pickup" type="number" min="0" step="any" value="0"></label>
+          <label class="field">底本来源<input id="edition" maxlength="130" placeholder="版本或出版信息"></label>
+          <label id="firstCheck"><input type="checkbox" id="firstConfirmed"> 我已核对 1999 年原版全曲及器乐段，所选声部覆盖完整曲式，非副歌节选。</label>
+        </div>
+      </div>
+      <p role="alert" id="ownedError"></p>
+      <div class="actions"><button type="button" data-close>取消</button><button id="ownedApply" class="primary" disabled>按此曲名导入</button></div>
+    </form>
+  </dialog>
+  <dialog id="filters" aria-labelledby="filterTitle">
+    <div class="dialog-top"><h2 id="filterTitle">筛选曲库</h2><button data-close data-icon="close" class="tool" title="关闭"></button></div>
+    <p>同一组可多选，跨组同时满足。品位和审核状态按原调、15 品设置下的同一难度版本匹配。</p>
+    <div id="filterFields"></div>
+    <div class="actions"><button id="filterClear">清空筛选</button><button id="filterApply" class="primary">查看结果</button></div>
+  </dialog>
   <dialog id="config" aria-labelledby="configTitle">
     <form id="configForm">
       <div class="dialog-top"><h2 id="configTitle">编谱设置</h2><button type="button" data-close data-icon="close" class="tool" title="关闭"></button></div>
@@ -108,13 +138,21 @@
   <script src="data/bachbeethoven.js"></script>
   <script src="data/other.js"></script>
   <script src="data/studies.js"></script>
+  <script src="data/library.js"></script>
+  <script src="data/requests.js"></script>
+  <script src="data/ballads.js"></script>
+  <script src="private/scores.js"></script>
   <script src="src/art.js"></script>
   <script src="src/import.js"></script>
+  <script src="src/ballad.js"></script>
   <script src="src/structure.js"></script>
   <script src="src/arrange.js"></script>
   <script src="src/fingering.js"></script>
   <script src="src/notation.js"></script>
   <script src="src/playback.js"></script>
+  <script src="src/library.js"></script>
+  <script src="src/requests.js"></script>
   <script src="src/app.js"></script>
 </body>
 </html>
+

@@ -1,0 +1,250 @@
+[
+  {
+    "id": "jingle-bells",
+    "title": "Jingle Bells",
+    "aliases": [
+      "铃儿响叮当",
+      "铃儿叮当响"
+    ],
+    "composer": "詹姆斯·洛德·皮尔庞特",
+    "category": "圣诞音乐",
+    "period": "浪漫时期",
+    "instruments": [
+      "旋律与和弦谱"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "entryName": "入门",
+    "melodyTrack": 1,
+    "featuredMelody": true,
+    "file": "sources/seasonal/10002.mid",
+    "scope": "全曲（底本一遍）",
+    "source": "Paul Hardy’s Xmas Tunebook 2019 (2024) · X:10002",
+    "url": "https://pghardy.net/tunebooks/#xmas",
+    "download": "https://pghardy.net/tunebooks/pgh_xmas_tunebook.abc",
+    "originalFile": "sources/seasonal/10002.abc",
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "© Paul Hardy · 弦页按原谱旋律及和弦标记转写并编配伴奏，略去歌词。改编沿用 CC BY-NC-SA 4.0，仅限非商业使用，须署名并以相同方式共享。"
+  },
+  {
+    "id": "silent-night",
+    "title": "Silent Night",
+    "aliases": [
+      "平安夜",
+      "Stille Nacht"
+    ],
+    "composer": "弗朗茨·格鲁伯",
+    "category": "圣诞音乐",
+    "period": "浪漫时期",
+    "instruments": [
+      "合唱"
+    ],
+    "skills": [
+      "和弦",
+      "多声部"
+    ],
+    "entryName": "入门",
+    "melodyTrack": 1,
+    "featuredMelody": true,
+    "file": "sources/seasonal/1295.mid",
+    "scope": "全曲（底本一遍）",
+    "source": "Mutopia #1295 · Steve Dunlop",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1295",
+    "download": "https://www.mutopiaproject.org/ftp/GruberFX/stille_nacht/stille_nacht.mid",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "SATB 合唱版，取高声部主旋律。"
+  },
+  {
+    "id": "we-wish",
+    "title": "We Wish You a Merry Christmas",
+    "aliases": [
+      "祝你圣诞快乐",
+      "祝你们圣诞快乐",
+      "祝愿你圣诞快乐"
+    ],
+    "composer": "英国传统曲调",
+    "category": "圣诞音乐",
+    "period": "传统圣歌与民歌",
+    "instruments": [
+      "旋律与和弦谱"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "entryName": "入门",
+    "melodyTrack": 1,
+    "featuredMelody": true,
+    "pickup": 480,
+    "file": "sources/seasonal/23001.mid",
+    "scope": "全曲（底本一遍）",
+    "source": "Paul Hardy’s Xmas Tunebook 2019 (2024) · X:23001",
+    "url": "https://pghardy.net/tunebooks/#xmas",
+    "download": "https://pghardy.net/tunebooks/pgh_xmas_tunebook.abc",
+    "originalFile": "sources/seasonal/23001.abc",
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "© Paul Hardy · 弦页按原谱旋律及和弦标记转写并编配伴奏，略去歌词。改编沿用 CC BY-NC-SA 4.0，仅限非商业使用，须署名并以相同方式共享。"
+  },
+  {
+    "id": "joy-world",
+    "title": "Joy to the World",
+    "aliases": [
+      "普世欢腾",
+      "普世欢腾歌",
+      "Antioch"
+    ],
+    "composer": "亨德尔 / 洛威尔·梅森",
+    "category": "圣诞音乐",
+    "period": "传统圣歌与民歌",
+    "instruments": [
+      "合唱"
+    ],
+    "skills": [
+      "和弦",
+      "多声部"
+    ],
+    "entryName": "入门",
+    "melodyTrack": 1,
+    "featuredMelody": true,
+    "file": "sources/seasonal/1223.mid",
+    "scope": "全曲（底本一遍）",
+    "source": "Mutopia #1223 · Steve Dunlop",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1223",
+    "download": "https://www.mutopiaproject.org/ftp/HandelGF/antioch/antioch.mid",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "SATB 合唱版，取高声部主旋律。"
+  },
+  {
+    "id": "deck-halls",
+    "title": "Deck the Halls",
+    "aliases": [
+      "装饰大厅",
+      "欢乐圣诞",
+      "装扮大厅"
+    ],
+    "composer": "威尔士传统曲调",
+    "category": "圣诞音乐",
+    "period": "传统圣歌与民歌",
+    "instruments": [
+      "旋律与和弦谱"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "entryName": "入门",
+    "melodyTrack": 1,
+    "featuredMelody": true,
+    "file": "sources/seasonal/4002.mid",
+    "scope": "全曲（底本一遍）",
+    "source": "Paul Hardy’s Xmas Tunebook 2019 (2024) · X:4002",
+    "url": "https://pghardy.net/tunebooks/#xmas",
+    "download": "https://pghardy.net/tunebooks/pgh_xmas_tunebook.abc",
+    "originalFile": "sources/seasonal/4002.abc",
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "© Paul Hardy · 弦页按原谱旋律及和弦标记转写并编配伴奏，略去歌词。改编沿用 CC BY-NC-SA 4.0，仅限非商业使用，须署名并以相同方式共享。"
+  },
+  {
+    "id": "first-noel",
+    "title": "The First Noel",
+    "aliases": [
+      "第一支圣诞歌",
+      "第一个圣诞节",
+      "圣诞佳音",
+      "圣诞初临"
+    ],
+    "composer": "英国传统曲调",
+    "category": "圣诞音乐",
+    "period": "传统圣歌与民歌",
+    "instruments": [
+      "合唱"
+    ],
+    "skills": [
+      "和弦",
+      "多声部"
+    ],
+    "entryName": "入门",
+    "melodyTrack": 1,
+    "featuredMelody": true,
+    "file": "sources/seasonal/1243.mid",
+    "scope": "全曲（底本一遍）",
+    "source": "Mutopia #1243 · Steve Dunlop",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1243",
+    "download": "https://www.mutopiaproject.org/ftp/Traditional/first_noel/first_noel.mid",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "SATB 合唱版，取高声部主旋律。"
+  },
+  {
+    "id": "holy-night",
+    "title": "O Holy Night",
+    "aliases": [
+      "圣善夜",
+      "圣洁之夜",
+      "神圣之夜",
+      "Minuit Chrétiens"
+    ],
+    "composer": "阿道夫·亚当",
+    "category": "圣诞音乐",
+    "period": "浪漫时期",
+    "instruments": [
+      "人声",
+      "钢琴"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "entryName": "入门",
+    "melodyTrack": 2,
+    "featuredMelody": true,
+    "instrumentalTrack": 3,
+    "file": "sources/seasonal/640.mid",
+    "scope": "全曲（底本一遍）",
+    "source": "Mutopia #640 · Gérard Gréco",
+    "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=640",
+    "download": "https://www.mutopiaproject.org/ftp/AdamA/minuit_chretiens/minuit_chretiens.mid",
+    "license": "Public Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Minuit Chrétiens · 声乐与钢琴版，保留钢琴引子和尾奏。"
+  },
+  {
+    "id": "christmas-tree",
+    "title": "O Christmas Tree",
+    "aliases": [
+      "圣诞树",
+      "噢，圣诞树",
+      "O Tannenbaum"
+    ],
+    "composer": "德国传统曲调",
+    "category": "圣诞音乐",
+    "period": "传统圣歌与民歌",
+    "instruments": [
+      "旋律与和弦谱"
+    ],
+    "skills": [
+      "和弦",
+      "分解和弦"
+    ],
+    "entryName": "入门",
+    "melodyTrack": 1,
+    "featuredMelody": true,
+    "pickup": 480,
+    "file": "sources/seasonal/15006.mid",
+    "scope": "全曲（底本一遍）",
+    "source": "Paul Hardy’s Xmas Tunebook 2019 (2024) · X:15006",
+    "url": "https://pghardy.net/tunebooks/#xmas",
+    "download": "https://pghardy.net/tunebooks/pgh_xmas_tunebook.abc",
+    "originalFile": "sources/seasonal/15006.abc",
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "credit": "© Paul Hardy · 弦页按原谱旋律及和弦标记转写并编配伴奏，略去歌词。改编沿用 CC BY-NC-SA 4.0，仅限非商业使用，须署名并以相同方式共享。"
+  }
+]

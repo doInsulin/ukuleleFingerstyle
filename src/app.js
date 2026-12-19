@@ -1,14 +1,14 @@
 (() => {
   'use strict';
   const $=id=>document.getElementById(id);
-  const {cover,icon}=Art;
-  const order=['chaconne','cello','wtc','czardas','spring','elise','moonlight','caprice','scale','cross'];
-  const library=order.map(id=>SCORES.find(s=>s.id===id));
+  const {icon}=Art;
+  const {works:library,cover}=Library;
   const foreign={chaconne:'Chaconne',cello:'Prélude',wtc:'Prélude',spring:'Frühlingslied',
     elise:'Für Elise',moonlight:'Adagio sostenuto',caprice:'Caprice No. 24'};
   const composers={'巴赫':'J. S. Bach','蒙蒂':'V. Monti','门德尔松':'F. Mendelssohn','贝多芬':'L. van Beethoven','帕格尼尼':'N. Paganini'};
   const levels=[...document.querySelectorAll('.levels button')];
   const settings={level:2,frets:15,transpose:0};
+  let automaticShift=false;
   const scroller=$('workspace');
   let current,structure,result,zoom=100,noticeTimer,printMode=false;
   let active=false,seekFollow=false,imported=null,importFile=null;
@@ -43,30 +43,61 @@
     if(s<=0) scroller.scrollTo(0,0);
     seekFollow=false;
   }
+  function searchMatch(s) {
+    const normalize=text=>text.normalize('NFKC').toLowerCase().replace(/[\s\p{P}～~→]/gu,'');
+    const terms=$('search').value.trim().split(/\s+/).map(normalize);
+    const fields=[s.title,s.singer,s.composer,s.opus,foreign[s.id],composers[s.composer],s.version,
+      ...(s.aliases||[]),...(s.dramas||[]),...(s.tags||[]),s.category].filter(Boolean).map(normalize);
+    return terms.every(term=>!term||fields.some(field=>field.includes(term)));
+  }
+  const levelName=()=>settings.level===0&&current.entryName||Arrangement.levels[settings.level].name;
+  const filters=Library.createFilters(searchMatch,renderList);
   function renderList() {
-    const q=$('search').value.trim().toLowerCase();
     const nav=$('tracks');
+    const top=nav.scrollTop;
+    const expanded=$('requests')?.open;
     nav.replaceChildren();
-    const tracks=(imported?[imported,...library]:library).filter(s=>
-      [s.title,s.composer,s.opus,foreign[s.id],composers[s.composer]].join(' ').toLowerCase().includes(q));
+    const tracks=library.filter(s=>searchMatch(s)&&filters.match(s));
+    if(imported&&searchMatch(imported)) tracks.unshift(imported);
     $('count').textContent=tracks.filter(s=>s.id!=='import').length;
     for (const score of tracks) {
       const b=document.createElement('button');
       b.className='track'+(current===score?' active':'');
-      b.title=score.title+' · '+score.composer;
+      b.title=score.title+' · '+(score.singer||score.composer);
       b.dataset.id=score.id;
       b.setAttribute('aria-current',current===score?'true':'false');
-      b.innerHTML=cover(score.id)+'<span class="words"><strong></strong><span></span></span>'+(score===current?icon('wave'):'');
+      const matches=filters.versions(score);
+      const version=matches.find(v=>v.level===settings.level)||matches[0];
+      b.innerHTML=cover(score)+'<span class="words"><strong></strong><span></span></span>'+(score===current?icon('wave'):'');
       b.querySelector('strong').textContent=score.title;
       b.querySelector('.words span').textContent=score.id==='import'?'本地导入 · '+score.composer:
-        [score.composer,score.opus,score.range.includes('节选')?'节选':''].filter(Boolean).join(' · ');
+        [score.aliases?.[0],score.singer||score.composer,score.opus,score.range.includes('节选')?'节选':'',
+          matches.length<4?version.name:'',version.status==='待审核'?'待审核':''].filter(Boolean).join(' · ');
+      if(version?.status==='待审核') b.querySelector('.words span').classList.add('pending');
       b.onclick=()=>{
         document.body.classList.remove('opened');
-        if(current!==score) select(score);
+        const previous=settings.level;
+        try{
+          if(version&&version.level!==settings.level){
+            settings.level=version.level;
+            select(score,current===score);
+          } else if(current!==score) select(score);
+        }catch(error){settings.level=previous;notify(error.message);}
       };
       nav.append(b);
     }
-    if(!tracks.length) nav.innerHTML='<p class="empty">未找到匹配的乐谱</p>';
+    const pending=filters.pending();
+    if(!tracks.length&&!pending.length) nav.innerHTML='<p class="empty">未找到匹配的乐谱</p>';
+    SongRequests.append(nav,pending,!tracks.length||!!$('search').value||!!expanded,score=>{
+      const last=settings.level;
+      const versions=filters.versions(score);
+      if(!versions.some(v=>v.level===last))settings.level=versions[0]?.level??last;
+      library.push(score);
+      try{select(score);}
+      catch(error){library.pop();settings.level=last;throw error;}
+      document.body.classList.remove('opened');
+    });
+    nav.scrollTop=top;
   }
   function credit(parent,score) {
     function link(text,url) {
@@ -78,20 +109,21 @@
     link(score.source,score.url);
     parent.append(' · ');
     link(score.license,score.licenseUrl);
-    parent.append(document.createElement('br'),'弦页 · 尤克里里自动改编 · '+Arrangement.levels[settings.level].name+'版');
+    parent.append(document.createElement('br'),'弦页 · 尤克里里自动改编 · '+levelName()+'版');
     if(score.credit) parent.append(document.createElement('br'),score.credit);
   }
   function description() {
     const s=current;
     $('title').textContent=s.title;
-    $('subtitle').textContent=[foreign[s.id],s.opus].filter(Boolean).join('  ·  ');
+    levels[0].textContent=s.entryName||'单音';
+    $('subtitle').textContent=[s.aliases?.[0]||foreign[s.id],s.opus].filter(Boolean).join('  ·  ');
     $('bpm').textContent='= '+Number(s.bpm.toFixed(2));
-    $('byline').textContent=[s.composer,composers[s.composer]].filter(Boolean).join('  '+String.fromCharCode(183)+'  ');
+    $('byline').textContent=s.singer||[s.composer,composers[s.composer]].filter(Boolean).join('  '+String.fromCharCode(183)+'  ');
     $('range').textContent=s.range;
     $('tuning').textContent='High G  ·  '+settings.frets+' 品'+(settings.transpose?'  ·  移调 '+(settings.transpose>0?'+':'')+settings.transpose:'');
-    $('art').innerHTML=cover(s.id);
+    $('art').innerHTML=cover(s);
     $('nowTitle').textContent=s.title;
-    $('nowSub').textContent=s.composer+' · '+Arrangement.levels[settings.level].name+'版';
+    $('nowSub').textContent=(s.singer||s.composer)+' · '+levelName()+'版';
     $('attribution').replaceChildren();
     credit($('attribution'),s);
     const about=$('about');
@@ -103,7 +135,32 @@
       return el;
     };
     p(s.title+' · '+s.range+' · '+(s.opus||s.composer));
+    const info=s.catalog;
+    $('review').hidden=info?.versions[settings.level].status!=='待审核';
+    if(info) {
+      p([info.category,info.period,...info.instruments,...info.skills].join(' · '));
+      if(SongRequests.files.has(s))p('自有谱 · '+s.file+' · 主旋律 '+(s.melodyTrack+1)+' 轨'+
+        (s.instrumentalTrack==null?'':' · 器乐 '+(s.instrumentalTrack+1)+' 轨')+'。未核验曲名和编曲，仅本次打开有效。');
+      else p(s.localEdition?'底本调性、15 品 · 自动检查':'原调、15 品设置下的版本检查');
+      for(const v of SongRequests.files.has(s)?[]:info.versions){
+        const row=p([v.name,v.maxFret==null?'未生成':'最高 '+v.maxFret+' 品',v.status,...v.reasons].join(' · '));
+        if(v.status==='待审核') row.className='attention';
+      }
+    }
     credit(p(''),s);
+    if(result.audit){
+      const a=result.audit;
+      p([s.version,...(s.dramas||[])].filter(Boolean).join(' · '));
+      p((structure.ballad.first?'First Love 专项对照 · ':'')+levelName()+'版与主旋律轨对照，不能据此确认原版完整性。');
+      p('旋律 '+a.kept+'/'+a.expected+' 音 · 遗漏 '+a.missing+' · 时值变化 '+a.timing+
+        ' · '+a.phrases.length+' 句 · 不完整 '+a.broken+' 句 · 音程变化 '+a.intervals+
+        ' · 走向变化 '+a.reversals+' · 句间八度调整 '+a.octaveChanges+' 次');
+      p('伴奏与旋律重叠且不低于旋律的音对 '+a.masking+' 组。请核听各段衔接与声部平衡。');
+      if(result.firstLove)for(const v of result.firstLove)
+        p(v.name+' · 旋律 '+v.kept+'/'+v.expected+' · 遗漏 '+v.missing+' · 时值变化 '+v.timing+
+          ' · 走向变化 '+v.reversals+' · 八度调整 '+v.octaveChanges+' · 伴奏重叠风险 '+v.masking+' 组');
+    }
+    if(s.featuredMelody)p('H 击弦 · P 勾弦 · S 滑音。标记位于目标音左侧。');
     p('High G 调弦（G4 / C4 / E4 / A4），最高 '+settings.frets+' 品。原谱共 '+structure.notes.length+' 音，当前编谱保留 '+result.notes.length+' 音。');
     if(s.id==='import') p('本地文件仅在本次打开时使用。MIDI 小节按拍号推算，MusicXML 按书写顺序演奏。');
     for(const warning of s.warnings||[]) p(warning);
@@ -112,14 +169,32 @@
   function layout() {
     $('paper').style.minWidth=Math.max(492,492*zoom/100)+'px';
     if(scroller.clientWidth<550) $('paper').style.minWidth=Math.min(390,scroller.clientWidth-20)*zoom/100+'px';
-    sheet.render(structure,result,zoom/100,current.id==='elise'?0:1,printMode);
+    const first=current.firstBar??(current.id==='elise'||current.pickup?0:1);
+    sheet.render(structure,result,zoom/100,first,printMode,current.measureNames);
     if(!printMode&&player.position>0) sheet.highlight(structure.clock.tick(player.position),player.playing);
   }
   function select(score,keep=false) {
     const st=score===current?structure:Structure.extract(score);
-    const compiled=Fingering.optimize(st,Arrangement.arrange(st,settings));
+    const effective={...settings};
+    if(automaticShift&&current!==score)effective.transpose=0;
+    const requested=effective.transpose;
+    if(st.ballad)effective.transpose=Ballad.transpose(st,effective);
+    const compiled=Fingering.optimize(st,Arrangement.arrange(st,effective));
+    if(st.ballad?.first){
+      // Compare all versions with the same source, fret limit and key.
+      compiled.firstLove=Arrangement.levels.map((l,level)=>{
+        const opts={...effective,level};
+        const version=level===effective.level?compiled:
+          Fingering.optimize(st,Arrangement.arrange(st,opts));
+        const {phrases,...summary}=version.audit;
+        return {name:level?l.name:'入门',phraseCount:phrases.length,...summary};
+      });
+    }
     if(!compiled.notes.length) throw Error('该难度没有可用的旋律，请切换难度。');
     const pos=keep?player.position:0,resume=keep&&player.playing;
+    automaticShift=(score===current&&automaticShift)||requested!==effective.transpose;
+    settings.transpose=effective.transpose;
+    if(requested!==effective.transpose)notify('为保持整句音程，全曲移调 '+settings.transpose+' 半音。');
     current=score;structure=st;result=compiled;
     levels.forEach((e,i)=>e.setAttribute('aria-pressed',String(i===settings.level)));
     renderList();
@@ -134,11 +209,14 @@
   }
   function configure(values) {
     const before={...settings};
+    const oldShift=automaticShift;
     try {
+      if('transpose' in values)automaticShift=false;
       Object.assign(settings,values);
       select(current,true);
     } catch(e) {
       Object.assign(settings,before);
+      automaticShift=oldShift;
       notify(e.message);
     }
   }
@@ -155,7 +233,7 @@
   $('bigger').onclick=()=>zoomTo(zoom+10);
   $('zoom').onclick=()=>zoomTo(100);
   levels.forEach((e,i)=>e.onclick=()=>{if(settings.level!==i) configure({level:i});});
-  $('search').oninput=renderList;
+  $('search').oninput=()=>{renderList();$('tracks').scrollTop=0;};
   $('menu').onclick=()=>document.body.classList.add('opened');
   $('shade').onclick=()=>document.body.classList.remove('opened');
   $('import').onclick=()=>$('file').click();
@@ -234,17 +312,18 @@
     });
   }
   $('export').onclick=async ()=>{
-    const level=Arrangement.levels[settings.level].name;
+    const level=levelName();
     const filename=current.title+'-'+level+'.json';
     const payload={schema:'xianye.score/v1',source:current,
       fields:{sourceNotes:['tick','durationTicks','midiPitch','track','velocity'],sourceId:'zero-based index in source.notes',
         string:'1=A4, 2=E4, 3=C4, 4=G4',finger:'0=open, 1=index … 4=little',time:'absolute ticks, ppq from source'},
       settings:{...settings,difficulty:level,tuning:['G4','C4','E4','A4']},
-      structure:{bars:structure.bars,melodySourceIds:structure.groups.map(g=>g.lead.id)},
-      arrangement:{notes:result.notes,registerSemitones:result.register,credit:$('attribution').innerText},
+      structure:{bars:structure.bars,melodySourceIds:structure.groups.filter(g=>g.featured!==false).map(g=>g.lead.id)},
+      arrangement:{notes:result.notes,registerSemitones:result.register,comparison:result.audit,
+        firstLoveVersions:result.firstLove,credit:$('attribution').innerText},
       mapping:result.mapping};
-    if(current===imported) {
-      try { payload.originalFile=await fileBytes(importFile); }
+    if(current===imported||SongRequests.files.has(current)) {
+      try { payload.originalFile=await fileBytes(SongRequests.files.get(current)||importFile); }
       catch {notify('未能读取原文件，请重新导入后再导出。');return;}
     }
     const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
@@ -275,3 +354,4 @@
   });
   select(library[0]);
 })();
+
